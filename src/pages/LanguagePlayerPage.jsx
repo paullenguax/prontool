@@ -6,6 +6,7 @@ import { useRef } from 'react'
 import { LANGUAGE_DATA } from '../languages.js'
 import { useAudio } from '../hooks/useAudio.js'
 import PhonemicChart from '../components/PhonemicChart.jsx'
+import FitToWidth from '../components/FitToWidth.jsx'
 import lenguaxLogo from '../assets/Lenguax-Logo-Abbreviated-Square.png'
 
 export default function LanguagePlayerPage() {
@@ -105,16 +106,20 @@ export default function LanguagePlayerPage() {
       )}
 
       {/* Chart */}
-      <div ref={chartRef} className="max-w-4xl mx-auto px-4 sm:px-6 py-6">
-        <PhonemicChart
-          language={lang}
-          langData={langData}
-          voice={voice}
-          play={play}
-          playing={playing}
-          compact={compact}
-        />
-        <div className="no-export mt-6 flex items-center justify-between text-xs text-gray-300">
+      <div className="px-4 sm:px-8 py-6">
+        <FitToWidth>
+        <div ref={chartRef} className="inline-block">
+          <PhonemicChart
+            language={lang}
+            langData={langData}
+            voice={voice}
+            play={play}
+            playing={playing}
+            compact={compact}
+          />
+        </div>
+        </FitToWidth>
+        <div className="no-export mt-4 flex items-center justify-between text-xs text-gray-300 min-w-max">
           <span>lenguax.com/pronunciation</span>
           <img src={lenguaxLogo} alt="Lenguax" className="h-8 w-auto opacity-40" />
         </div>

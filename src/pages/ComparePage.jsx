@@ -4,6 +4,7 @@ import { ArrowLeft, X } from 'lucide-react'
 import { LANGUAGE_DATA } from '../languages.js'
 import { useAudio } from '../hooks/useAudio.js'
 import PhonemicChart from '../components/PhonemicChart.jsx'
+import FitToWidth from '../components/FitToWidth.jsx'
 
 const active = Object.entries(LANGUAGE_DATA).filter(([, l]) => l.status !== 'coming_soon')
 
@@ -130,14 +131,16 @@ function ChartPanel({ lang, langData, voice, play, playing, onClear }) {
       >
         <X className="w-4 h-4" />
       </button>
-      <PhonemicChart
-        language={lang}
-        langData={langData}
-        voice={voice}
-        play={play}
-        playing={playing}
-        compact
-      />
+      <FitToWidth>
+        <PhonemicChart
+          language={lang}
+          langData={langData}
+          voice={voice}
+          play={play}
+          playing={playing}
+          compact
+        />
+      </FitToWidth>
     </div>
   )
 }

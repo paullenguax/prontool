@@ -1,200 +1,263 @@
-import React, { useMemo } from 'react'
+import React, { useMemo, useState, useRef, useCallback } from 'react'
 import PhonemeCell from './PhonemeCell.jsx'
+import ChartInfo from './ChartInfo.jsx'
+import { flagUrl } from '../flags.js'
+import '@fontsource/noto-sans/400.css'
+import '@fontsource/noto-sans/600.css'
+import '@fontsource/oswald/500.css'
+import './PhonemicChart.css'
 
-// ─── Derive subtype for a cell given its section ───────────────────────────
+// ── Subtype per cell (drives colour) ────────────────────────────────────────
 function cellSubtype(section, rowIdx) {
   if (section.category === 'tone') return 'tone'
-  if (section.category === 'diphthong') return section.subtype || 'diphthong'
-  if (section.category === 'vowel') return section.subtype || 'oral'
-  // consonant
-  if (section.rowSubtypes && rowIdx !== undefined) return section.rowSubtypes[rowIdx] ?? 'sonorant'
+  if (section.rowSubtypes && rowIdx !== undefined) return section.rowSubtypes[rowIdx] ?? 'voiced'
+  if (section.subtype) return section.subtype
+  if (section.category === 'diphthong') return 'diphthong'
+  if (section.category === 'vowel') return 'oral'
   return 'unvoiced'
 }
 
-// ─── Grid of cells (handles rows or list) ─────────────────────────────────
-function SectionGrid({ section, language, voice, play, playing, compact }) {
-  const colCount = useMemo(() => {
-    if (section.rows) return Math.max(...section.rows.map(r => r.length))
-    return null
-  }, [section])
+// Sonorants are voiced; Storyline charts only distinguish voiced/unvoiced.
+const COLOUR_OF = { sonorant: 'voiced' }
+const colourOf = st => COLOUR_OF[st] || st
 
-  if (section.rows) {
-    return (
-      <div className="space-y-1">
-        {section.rows.map((row, rowIdx) => {
-          const subtype = cellSubtype(section, rowIdx)
-          const padded = row.length < colCount
-            ? [...row, ...Array(colCount - row.length).fill(null)]
-            : row
-          return (
-            <div
-              key={rowIdx}
-              className="grid gap-1"
-              style={{ gridTemplateColumns: `repeat(${colCount}, minmax(0,1fr))` }}
-            >
-              {padded.map((cell, colIdx) =>
-                cell ? (
-                  <PhonemeCell
-                    key={`${cell.ipa}-${rowIdx}-${colIdx}`}
-                    {...cell}
-                    subtype={subtype}
-                    language={language}
-                    voice={voice}
-                    play={play}
-                    playing={playing}
-                    compact={compact}
-                  />
-                ) : (
-                  <div key={`empty-${rowIdx}-${colIdx}`} />
-                )
-              )}
-            </div>
-          )
-        })}
-      </div>
-    )
-  }
-
-  if (section.list) {
-    const subtype = cellSubtype(section)
-    return (
-      <div className="grid gap-1" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(72px,1fr))' }}>
-        {section.list.map((cell, idx) => (
-          <PhonemeCell
-            key={`${cell.ipa}-${idx}`}
-            {...cell}
-            subtype={subtype}
-            language={language}
-            voice={voice}
-            play={play}
-            playing={playing}
-            compact={compact}
-          />
-        ))}
-      </div>
-    )
-  }
-
-  return null
-}
-
-// ─── One labelled section block ────────────────────────────────────────────
-function SectionBlock({ section, language, voice, play, playing, compact }) {
-  const allIpas = useMemo(() => {
-    const cells = section.rows
-      ? section.rows.flat().filter(Boolean)
-      : (section.list || [])
-    return cells.map(c => c.ipa).filter(Boolean)
-  }, [section])
-
-  return (
-    <div className="flex gap-3 items-start">
-      {/* Rotated label */}
-      <div className="flex-shrink-0 w-6 flex items-center justify-center">
-        <span
-          className="text-xs font-bold tracking-widest uppercase text-gray-400 whitespace-nowrap select-none"
-          style={{ writingMode: 'vertical-rl', transform: 'rotate(180deg)' }}
-        >
-          {section.title}
-        </span>
-      </div>
-
-      {/* Grid */}
-      <div className="flex-1 min-w-0">
-        {section.subtitle && (
-          <p className="text-xs text-gray-400 mb-1.5">{section.subtitle}</p>
-        )}
-        <SectionGrid
-          section={section}
-          language={language}
-          voice={voice}
-          play={play}
-          playing={playing}
-          compact={compact}
-        />
-        {allIpas.length > 1 && section.category !== 'tone' && (
-          <button
-            onClick={() => {/* play all handled by parent */}}
-            className="mt-1.5 text-xs text-gray-400 hover:text-gray-600 transition-colors"
-          >
-            ▶ play all
-          </button>
-        )}
-      </div>
-    </div>
-  )
-}
-
-// ─── Legend ────────────────────────────────────────────────────────────────
-const LEGEND = [
-  { subtype: 'oral',      label: 'Oral vowels',   bg: 'bg-sky-100 border-sky-300' },
-  { subtype: 'nasal',     label: 'Nasal vowels',  bg: 'bg-sky-400 border-sky-600' },
-  { subtype: 'diphthong', label: 'Diphthongs',    bg: 'bg-indigo-100 border-indigo-300' },
-  { subtype: 'unvoiced',  label: 'Voiceless',     bg: 'bg-emerald-50 border-emerald-300' },
-  { subtype: 'voiced',    label: 'Voiced',        bg: 'bg-emerald-200 border-emerald-400' },
-  { subtype: 'sonorant',  label: 'Sonorant',      bg: 'bg-emerald-400 border-emerald-600' },
-  { subtype: 'tone',      label: 'Tones',         bg: 'bg-amber-100 border-amber-300' },
+// Legend shows a contrast only when both sides of it appear in the chart.
+// Diphthongs, tones and glides are identified by their section label instead.
+const LEGEND_GROUPS = [
+  [{ st: 'nasal', label: 'nasal' }, { st: 'oral', label: 'oral' }],
+  [{ st: 'voiced', label: 'voiced' }, { st: 'unvoiced', label: 'unvoiced' }],
+  [{ st: 'aspirated', label: 'aspirated' }, { st: 'unaspirated', label: 'unaspirated' }],
+  [{ st: 'tense', label: 'tense' }, { st: 'lenis', label: 'lenis' }, { st: 'aspirated', label: 'aspirated' }],
 ]
 
-function usePresentSubtypes(sections) {
+function sectionRows(section) {
+  return section.rows || (section.list ? [section.list] : [])
+}
+
+function useLegend(sections) {
   return useMemo(() => {
     const seen = new Set()
-    for (const sec of sections) {
-      if (sec.category === 'tone') { seen.add('tone'); continue }
-      if (sec.category === 'diphthong') { seen.add(sec.subtype || 'diphthong'); continue }
-      if (sec.category === 'vowel') { seen.add(sec.subtype || 'oral'); continue }
-      // consonant
-      if (sec.rowSubtypes) sec.rowSubtypes.forEach(s => seen.add(s))
-      else seen.add('unvoiced')
-    }
-    return LEGEND.filter(l => seen.has(l.subtype))
+    sections.forEach(sec => sectionRows(sec).forEach((row, ri) => {
+      if (row.some(Boolean)) seen.add(colourOf(cellSubtype(sec, ri)))
+    }))
+    return LEGEND_GROUPS.filter(g => g.every(({ st }) => seen.has(st)))
   }, [sections])
 }
 
-// ─── Main chart ────────────────────────────────────────────────────────────
-export default function PhonemicChart({
-  language, langData, voice, play, playing, compact = false,
-}) {
+// ── Layout: place every section on one shared cell grid ─────────────────────
+// A section may set `at: [row, col]` (1-based, in cells) to position itself.
+// Otherwise: vowel sections stack top-left, diphthong/tone sections stack
+// top-right, everything else runs full-width underneath.
+function layoutSections(sections) {
+  const items = sections.map((s, si) => {
+    const rows = sectionRows(s)
+    return { s, si, rows, h: rows.length, w: Math.max(0, ...rows.map(r => r.length)) }
+  })
+  const isLeft  = s => s.column === 'left'  || (!s.column && s.category === 'vowel')
+  const isRight = s => s.column === 'right' || (!s.column && (s.category === 'diphthong' || s.category === 'tone'))
+
+  const auto  = items.filter(it => !it.s.at)
+  const left  = auto.filter(it => isLeft(it.s))
+  const right = auto.filter(it => !isLeft(it.s) && isRight(it.s))
+  const full  = auto.filter(it => !isLeft(it.s) && !isRight(it.s))
+
+  const leftW  = Math.max(0, ...left.map(it => it.w))
+  const rightW = Math.max(0, ...right.map(it => it.w))
+  const fullW  = Math.max(0, ...full.map(it => it.w))
+  const width  = Math.max(fullW, leftW + (right.length ? 1 + rightW : 0))
+
+  let r = 1
+  left.forEach(it => { it.row = r; it.col = 1; r += it.h })
+  const leftH = r - 1
+  r = 1
+  right.forEach(it => { it.row = r; it.col = width - rightW + 1; r += it.h })
+  r = Math.max(leftH, r - 1) + 1
+  full.forEach(it => { it.row = r; it.col = 1; r += it.h })
+
+  items.filter(it => it.s.at).forEach(it => { [it.row, it.col] = it.s.at })
+
+  const cols = Math.max(0, ...items.map(it => it.col + it.w - 1))
+  const rows = Math.max(0, ...items.map(it => it.row + it.h - 1))
+  return { items, cols, rows }
+}
+
+// "English (British RP)" → ["English", "British RP"]; "Mandarin Chinese" → ["Mandarin", "Chinese"]
+function nameLines(langData) {
+  if (langData.displayName) return langData.displayName
+  const m = langData.name.match(/^(.*?)\s*\((.*)\)\s*$/)
+  if (m) return [m[1], m[2]]
+  const words = langData.name.split(' ')
+  return words.length === 2 ? words : [langData.name]
+}
+
+// ── Main chart ──────────────────────────────────────────────────────────────
+export default function PhonemicChart({ language, langData, voice, play, playing, compact = false }) {
   const sections = langData.sections
-  const legend = usePresentSubtypes(sections)
+  const legend = useLegend(sections)
+  const layout = useMemo(() => layoutSections(sections), [sections])
+
+  // Flat list of every cell with its grid position — drives rendering and arrow keys
+  const entries = useMemo(() => layout.items.flatMap(it =>
+    it.rows.flatMap((row, ri) => row.map((cell, ci) => cell && {
+      key: `${it.si}-${ri}-${ci}`,
+      cell,
+      subtype: cellSubtype(it.s, ri),
+      r: it.row + ri,
+      c: it.col + ci,
+    }).filter(Boolean))
+  ), [layout])
+
+  const [focusedKey, setFocusedKey] = useState(null)
+  // ?info in the URL opens the notes on load (handy for linking straight to them)
+  const [showInfo, setShowInfo] = useState(() => new URLSearchParams(window.location.search).has('info'))
+  const closeInfo = useCallback(() => setShowInfo(false), [])
+  const cellRefs = useRef({})
+
+  const focusEntry = useCallback(entry => {
+    if (!entry) return
+    setFocusedKey(entry.key)
+    cellRefs.current[entry.key]?.focus()
+  }, [])
+
+  const handleKeyDown = useCallback(e => {
+    const KEYS = ['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Enter', ' ']
+    if (!KEYS.includes(e.key)) return
+    e.preventDefault()
+
+    const cur = entries.find(en => en.key === focusedKey)
+    if (!cur) { focusEntry(entries[0]); return }
+
+    if (e.key === 'Enter') { play(language, 'phoneme', cur.cell.ipa, voice); return }
+    if (e.key === ' ') {
+      if (cur.cell.example && cur.subtype !== 'tone') play(language, 'word', cur.cell.example, voice)
+      return
+    }
+
+    let best = null
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      const dir = e.key === 'ArrowRight' ? 1 : -1
+      for (const en of entries) {
+        if (en.r !== cur.r || (en.c - cur.c) * dir <= 0) continue
+        if (!best || Math.abs(en.c - cur.c) < Math.abs(best.c - cur.c)) best = en
+      }
+    } else {
+      // Nearest row in that direction, then nearest column within it
+      const dir = e.key === 'ArrowDown' ? 1 : -1
+      for (const en of entries) {
+        if ((en.r - cur.r) * dir <= 0) continue
+        const dr = Math.abs(en.r - cur.r), dc = Math.abs(en.c - cur.c)
+        if (!best) { best = en; continue }
+        const br = Math.abs(best.r - cur.r), bc = Math.abs(best.c - cur.c)
+        if (dr < br || (dr === br && dc < bc)) best = en
+      }
+    }
+    focusEntry(best)
+  }, [entries, focusedKey, focusEntry, play, language, voice])
+
+  const flag = flagUrl(langData.flag)
 
   return (
-    <div className="flex gap-6 items-start">
-      {/* Sections column */}
-      <div className="flex-1 min-w-0 space-y-5">
-        {sections.map((sec, i) => (
-          <SectionBlock
-            key={i}
-            section={sec}
-            language={language}
-            voice={voice}
-            play={play}
-            playing={playing}
-            compact={compact}
-          />
-        ))}
-      </div>
-
-      {/* Sidebar: flag + title + legend */}
-      <div className="flex-shrink-0 w-40 space-y-4 pt-1">
-        <div className="text-right space-y-1">
-          <div className="text-4xl">{langData.flag}</div>
-          <p className="text-xs font-semibold text-gray-400 uppercase tracking-wide leading-tight">
-            Interactive<br />Phonemic Chart
-          </p>
-          <p className="text-base font-bold text-gray-800 leading-snug">{langData.name}</p>
-        </div>
-
-        <div className="border-t border-gray-200 pt-3 space-y-1.5">
-          {legend.map(({ subtype, label, bg }) => (
-            <div key={subtype} className="flex items-center gap-2">
-              <div className={`w-4 h-4 rounded border flex-shrink-0 ${bg}`} />
-              <span className="text-xs text-gray-600">{label}</span>
+    <div
+      className={`pc-chart${compact ? ' pc-chart--compact' : ''}`}
+      onKeyDown={handleKeyDown}
+      tabIndex={0}
+      role="application"
+      aria-label={`${langData.name} phonemic chart. Use arrow keys to navigate, Enter or Space to play.`}
+    >
+      <div className="pc-body">
+        <div
+          className="pc-grid"
+          style={{
+            gridTemplateColumns: `var(--pc-label-w) repeat(${layout.cols}, var(--pc-cell-w))`,
+            gridTemplateRows: `repeat(${layout.rows}, var(--pc-row-h))`,
+          }}
+        >
+          {layout.items.map(it => (
+            <div
+              key={`label-${it.si}`}
+              className={`pc-label pc--${colourOf(cellSubtype(it.s, 0))}${it.h === 1 ? ' pc-label--short' : ''}`}
+              style={{ gridRow: `${it.row} / span ${it.h}`, gridColumn: it.col }}
+            >
+              <span
+                className="pc-label-text"
+                style={{ width: `calc(${it.h} * var(--pc-row-h) - 6px)` }}
+              >
+                {it.s.title}
+              </span>
             </div>
+          ))}
+
+          {entries.map(({ key, cell, subtype, r, c }) => (
+            <PhonemeCell
+              key={key}
+              ref={el => { cellRefs.current[key] = el }}
+              style={{ gridRow: r, gridColumn: c + 1 }}
+              ipa={cell.ipa}
+              example={cell.example}
+              highlighted={cell.highlighted}
+              description={cell.description}
+              needsSchwa={cell.needsSchwa}
+              subtype={subtype}
+              colour={colourOf(subtype)}
+              language={language}
+              voice={voice}
+              play={play}
+              playing={playing}
+              compact={compact}
+              isFocused={focusedKey === key}
+              onFocus={() => setFocusedKey(key)}
+            />
           ))}
         </div>
 
-        <p className="text-xs text-gray-300 leading-tight">© Lenguax English Language Training, Testing & Research Ltd.</p>
+        <aside className="pc-side">
+          {flag
+            ? <img className="pc-flag" src={flag} alt="" />
+            : <span className="pc-flag-emoji">{langData.flag}</span>}
+          <div className="pc-title">
+            <div>Interactive</div>
+            <div>Phonemic Chart</div>
+          </div>
+          <div className="pc-name">
+            {nameLines(langData).map(l => <div key={l}>{l}</div>)}
+          </div>
+          <button
+            type="button"
+            className="pc-info-btn"
+            onClick={() => setShowInfo(true)}
+            data-html2canvas-ignore="true"
+            title="How this chart was put together"
+          >
+            <span className="pc-info-icon" aria-hidden="true">i</span>
+            About this chart
+          </button>
+          {legend.length > 0 && (
+            <div className="pc-legend">
+              {legend.map(group => (
+                <div key={group[0].st} className="pc-legend-group">
+                  {group.map(({ st, label }) => (
+                    <div key={st} className="pc-legend-item">
+                      <span className={`pc-legend-swatch pc--${st}`} />
+                      <span>{label}</span>
+                    </div>
+                  ))}
+                </div>
+              ))}
+            </div>
+          )}
+        </aside>
+      </div>
+
+      {showInfo && <ChartInfo langData={langData} onClose={closeInfo} />}
+
+      <div className="pc-copyright">
+        © Copyright Lenguax English Language Training, Testing &amp; Research Ltd. www.lenguax.com
+      </div>
+
+      <div className="pc-kbd-hint" aria-hidden="true" data-html2canvas-ignore="true">
+        <kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> navigate
+        &nbsp;&nbsp;<kbd>Enter</kbd> play sound
+        &nbsp;&nbsp;<kbd>Space</kbd> play example word
       </div>
     </div>
   )

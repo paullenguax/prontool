@@ -1,7 +1,7 @@
 import { useRef, useState, useEffect, useCallback } from 'react'
 import { ref, getDownloadURL } from 'firebase/storage'
 import { storage } from '../firebase.js'
-import { sanitizeIdentifier } from '../../ipaMap.js'
+import { phonemeId, wordId, audioPath } from '../audioIds.js'
 
 export function useAudio() {
   const ctxRef = useRef(null)
@@ -35,8 +35,7 @@ export function useAudio() {
     const ctx = ctxRef.current
     if (!ctx) return
     if (ctx.state === 'suspended') await ctx.resume()
-    const safe = sanitizeIdentifier(id)
-    const path = `phoneme-audio/${lang}-${type}-${safe}-${voice}.mp3`
+    const path = audioPath(lang, type, type === 'word' ? wordId(id) : phonemeId(id), voice)
     setPlaying({ lang, id, type })
     const buffer = await fetchBuffer(path)
     if (!buffer) { setPlaying(null); return }
@@ -52,8 +51,7 @@ export function useAudio() {
     if (!ctx) return
     if (ctx.state === 'suspended') await ctx.resume()
     for (const ipa of ipas) {
-      const safe = sanitizeIdentifier(ipa)
-      const path = `phoneme-audio/${lang}-phoneme-${safe}-${voice}.mp3`
+      const path = audioPath(lang, 'phoneme', phonemeId(ipa), voice)
       setPlaying({ lang, id: ipa, type: 'phoneme' })
       const buffer = await fetchBuffer(path)
       if (!buffer) continue
