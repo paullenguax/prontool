@@ -122,14 +122,25 @@ export default function PhonemicChart({ language, langData, voice, play, playing
   const handleKeyDown = useCallback(e => {
     const KEYS = ['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Enter', ' ']
     if (!KEYS.includes(e.key)) return
+    // Leave the info button and its dialog alone. The dialog is a portal, so its
+    // key events still bubble here through React although it's outside the chart.
+    if (!e.currentTarget.contains(e.target) || e.target.closest('.pc-info-btn')) return
     e.preventDefault()
 
     const cur = entries.find(en => en.key === focusedKey)
     if (!cur) { focusEntry(entries[0]); return }
 
-    if (e.key === 'Enter') { play(language, 'phoneme', cur.cell.ipa, voice); return }
+    // Press the cell's own buttons so keys give the same feedback as clicks
+    // (schwa flash, word highlight)
+    if (e.key === 'Enter') {
+      cellRefs.current[cur.key]?.querySelector('.pc-sym')?.click()
+      return
+    }
     if (e.key === ' ') {
-      if (cur.cell.example && cur.subtype !== 'tone') play(language, 'word', cur.cell.example, voice)
+      const wordBtn = cellRefs.current[cur.key]?.querySelector('.pc-word')
+      if (wordBtn) wordBtn.click()
+      // compact mode has no word button, but Space still plays the word
+      else if (cur.cell.example && cur.subtype !== 'tone') play(language, 'word', cur.cell.example, voice)
       return
     }
 
