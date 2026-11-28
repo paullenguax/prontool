@@ -105,16 +105,18 @@ export default function LanguagePlayerPage() {
       )}
 
       {/* Chart */}
-      <div ref={chartRef} className="max-w-4xl mx-auto px-4 sm:px-6 py-6">
-        <PhonemicChart
-          language={lang}
-          langData={langData}
-          voice={voice}
-          play={play}
-          playing={playing}
-          compact={compact}
-        />
-        <div className="no-export mt-6 flex items-center justify-between text-xs text-gray-300">
+      <div className="px-4 sm:px-8 py-6 overflow-x-auto">
+        <div ref={chartRef} className="inline-block">
+          <PhonemicChart
+            language={lang}
+            langData={langData}
+            voice={voice}
+            play={play}
+            playing={playing}
+            compact={compact}
+          />
+        </div>
+        <div className="no-export mt-4 flex items-center justify-between text-xs text-gray-300 min-w-max">
           <span>lenguax.com/pronunciation</span>
           <img src={lenguaxLogo} alt="Lenguax" className="h-8 w-auto opacity-40" />
         </div>
