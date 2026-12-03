@@ -1,25 +1,11 @@
-import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { doc, getDoc } from 'firebase/firestore'
-import { db } from '../firebase.js'
-import { LANGUAGE_DATA } from '../languages.js'
+import { useLanguageStatus } from '../hooks/useLanguageStatus.js'
+import { flagUrl } from '../flags.js'
 import lenguaxLogo from '../assets/Lenguax-Logo-Abbreviated-Square.png'
 
 export default function LanguageGridPage() {
   const navigate = useNavigate()
-  const [statusOverrides, setStatusOverrides] = useState({})
-
-  useEffect(() => {
-    getDoc(doc(db, 'pronunciation_config', 'status'))
-      .then(snap => { if (snap.exists()) setStatusOverrides(snap.data()) })
-      .catch(() => {})
-  }, [])
-
-  const languages = Object.entries(LANGUAGE_DATA).map(([code, lang]) => ({
-    code,
-    ...lang,
-    status: statusOverrides[code] ?? lang.status ?? 'active',
-  }))
+  const languages = useLanguageStatus()
 
   const active    = languages.filter(l => l.status !== 'coming_soon')
   const comingSoon = languages.filter(l => l.status === 'coming_soon')
@@ -42,7 +28,7 @@ export default function LanguageGridPage() {
               onClick={() => navigate(`/${code}`)}
               className="flex flex-col items-center gap-2 p-5 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md hover:border-sky-300 transition-all group"
             >
-              <span className="text-4xl group-hover:scale-110 transition-transform">{flag}</span>
+              <Flag flag={flag} className="h-9 group-hover:scale-110 transition-transform" />
               <span className="text-sm font-semibold text-gray-700 text-center leading-tight">{name}</span>
             </button>
           ))}
@@ -57,7 +43,7 @@ export default function LanguageGridPage() {
                   key={code}
                   className="flex flex-col items-center gap-1.5 p-4 bg-white rounded-xl border border-gray-100 opacity-50 select-none"
                 >
-                  <span className="text-3xl grayscale">{flag}</span>
+                  <Flag flag={flag} className="h-7 grayscale" />
                   <span className="text-xs text-gray-500 text-center leading-tight">{name}</span>
                 </div>
               ))}
@@ -71,4 +57,12 @@ export default function LanguageGridPage() {
       </div>
     </div>
   )
+}
+
+// Flag images (emoji flags show as letters on Windows)
+function Flag({ flag, className }) {
+  const url = flagUrl(flag)
+  return url
+    ? <img src={url} alt="" className={`w-auto rounded-sm ring-1 ring-black/10 ${className}`} />
+    : <span className="text-4xl">{flag}</span>
 }

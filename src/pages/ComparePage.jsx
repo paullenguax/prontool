@@ -4,9 +4,10 @@ import { ArrowLeft, X } from 'lucide-react'
 import { LANGUAGE_DATA } from '../languages.js'
 import { useAudio } from '../hooks/useAudio.js'
 import PhonemicChart from '../components/PhonemicChart.jsx'
+import { useLanguageStatus } from '../hooks/useLanguageStatus.js'
+import { useAvailableVoices, pickVoice } from '../hooks/useAvailableVoices.js'
 import FitToWidth from '../components/FitToWidth.jsx'
 
-const active = Object.entries(LANGUAGE_DATA).filter(([, l]) => l.status !== 'coming_soon')
 
 export default function ComparePage() {
   const [searchParams, setSearchParams] = useSearchParams()
@@ -24,6 +25,14 @@ export default function ComparePage() {
 
   const dataA = langA ? LANGUAGE_DATA[langA] : null
   const dataB = langB ? LANGUAGE_DATA[langB] : null
+  const languages = useLanguageStatus()
+  const voicesA = useAvailableVoices(langA, dataA)
+  const voicesB = useAvailableVoices(langB, dataB)
+  // Show the switch if either chart has both voices; each chart falls back to
+  // a voice it actually has
+  const showVoiceSwitch = voicesA.length > 1 || voicesB.length > 1
+  const voiceA = pickVoice(voice, voicesA, dataA?.defaultVoice || 'female')
+  const voiceB = pickVoice(voice, voicesB, dataB?.defaultVoice || 'female')
 
   return (
     <div className="min-h-screen bg-gray-50">
@@ -39,7 +48,8 @@ export default function ComparePage() {
 
         <div className="flex-1" />
 
-        {/* Voice toggle */}
+        {/* Voice toggle: only when a chart has both voices recorded */}
+        {showVoiceSwitch && (
         <div className="flex rounded-lg overflow-hidden border border-gray-200">
           {['female', 'male'].map(v => (
             <button
@@ -53,6 +63,7 @@ export default function ComparePage() {
             </button>
           ))}
         </div>
+        )}
       </div>
 
       {error && (
@@ -66,13 +77,13 @@ export default function ComparePage() {
 
         {/* Pickers */}
         <div className="grid grid-cols-2 gap-4 mb-8">
-          <LanguagePicker
+          <LanguagePicker languages={languages}
             label="Language A"
             value={langA}
             onChange={setLangA}
             exclude={langB}
           />
-          <LanguagePicker
+          <LanguagePicker languages={languages}
             label="Language B"
             value={langB}
             onChange={setLangB}
@@ -83,8 +94,8 @@ export default function ComparePage() {
         {/* Charts */}
         {dataA || dataB ? (
           <div className="grid md:grid-cols-2 gap-8">
-            <ChartPanel lang={langA} langData={dataA} voice={voice} play={play} playing={playing} onClear={() => setLangA('')} />
-            <ChartPanel lang={langB} langData={dataB} voice={voice} play={play} playing={playing} onClear={() => setLangB('')} />
+            <ChartPanel lang={langA} langData={dataA} voice={voiceA} play={play} playing={playing} onClear={() => setLangA('')} />
+            <ChartPanel lang={langB} langData={dataB} voice={voiceB} play={play} playing={playing} onClear={() => setLangB('')} />
           </div>
         ) : (
           <p className="text-center text-gray-400 py-20">Select two languages above to compare their phonemic inventories.</p>
@@ -94,7 +105,7 @@ export default function ComparePage() {
   )
 }
 
-function LanguagePicker({ label, value, onChange, exclude }) {
+function LanguagePicker({ label, value, onChange, exclude, languages }) {
   return (
     <div>
       <label className="block text-xs font-semibold text-gray-500 uppercase tracking-wide mb-1.5">{label}</label>
@@ -104,10 +115,12 @@ function LanguagePicker({ label, value, onChange, exclude }) {
         className="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm text-gray-700 bg-white focus:outline-none focus:ring-2 focus:ring-sky-400"
       >
         <option value="">— choose —</option>
-        {active
-          .filter(([code]) => code !== exclude)
-          .map(([code, lang]) => (
-            <option key={code} value={code}>{lang.flag} {lang.name}</option>
+        {languages
+          .filter(l => l.code !== exclude)
+          .map(l => (
+            <option key={l.code} value={l.code} disabled={l.status === 'coming_soon'}>
+              {l.name}{l.status === 'coming_soon' ? ' (coming soon)' : ''}
+            </option>
           ))}
       </select>
     </div>

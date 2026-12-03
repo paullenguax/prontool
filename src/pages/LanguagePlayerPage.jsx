@@ -5,6 +5,7 @@ import html2canvas from 'html2canvas'
 import { useRef } from 'react'
 import { LANGUAGE_DATA } from '../languages.js'
 import { useAudio } from '../hooks/useAudio.js'
+import { useAvailableVoices, pickVoice } from '../hooks/useAvailableVoices.js'
 import PhonemicChart from '../components/PhonemicChart.jsx'
 import FitToWidth from '../components/FitToWidth.jsx'
 import lenguaxLogo from '../assets/Lenguax-Logo-Abbreviated-Square.png'
@@ -13,7 +14,9 @@ export default function LanguagePlayerPage() {
   const { lang } = useParams()
   const navigate = useNavigate()
   const langData = LANGUAGE_DATA[lang]
-  const [voice, setVoice] = useState(langData?.defaultVoice || 'female')
+  const [chosenVoice, setVoice] = useState(langData?.defaultVoice || 'female')
+  const voices = useAvailableVoices(lang, langData)
+  const voice = pickVoice(chosenVoice, voices, langData?.defaultVoice || 'female')
   const [compact, setCompact] = useState(false)
   const { play, playing, error } = useAudio()
   const chartRef = useRef(null)
@@ -54,7 +57,8 @@ export default function LanguagePlayerPage() {
 
         <div className="flex-1" />
 
-        {/* Voice toggle */}
+        {/* Voice toggle: only when both voices have been recorded */}
+        {voices.length > 1 && (
         <div className="flex rounded-lg overflow-hidden border border-gray-200">
           {['female', 'male'].map(v => (
             <button
@@ -68,6 +72,7 @@ export default function LanguagePlayerPage() {
             </button>
           ))}
         </div>
+        )}
 
         {/* Compact toggle */}
         <button
