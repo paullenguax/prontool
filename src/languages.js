@@ -67,35 +67,35 @@ export const LANGUAGE_DATA = {
         "rowSubtypes": ["unvoiced", "voiced", "sonorant"],
         "rows": [
           [
-            { "ipa": "p",  "example": "pin",    "highlighted": "[p]in",     "needsSchwa": true, "description": "voiceless bilabial stop" },
-            { "ipa": "f",  "example": "fin",    "highlighted": "[f]in",     "needsSchwa": true, "description": "voiceless labiodental fricative" },
-            { "ipa": "θ",  "example": "thin",   "highlighted": "[th]in",    "needsSchwa": true, "description": "voiceless dental fricative" },
-            { "ipa": "t",  "example": "tin",    "highlighted": "[t]in",     "needsSchwa": true, "description": "voiceless alveolar stop" },
-            { "ipa": "s",  "example": "sin",    "highlighted": "[s]in",     "needsSchwa": true, "description": "voiceless alveolar fricative" },
-            { "ipa": "ʃ",  "example": "shin",   "highlighted": "[sh]in",    "needsSchwa": true, "description": "voiceless postalveolar fricative" },
-            { "ipa": "tʃ", "example": "chin",   "highlighted": "[ch]in",    "needsSchwa": true, "description": "voiceless postalveolar affricate" },
-            { "ipa": "k",  "example": "kin",    "highlighted": "[k]in",     "needsSchwa": true, "description": "voiceless velar stop" },
-            { "ipa": "h",  "example": "hint",   "highlighted": "[h]int",    "needsSchwa": true, "description": "voiceless glottal fricative" }
+            { "ipa": "p",  "example": "pin",    "highlighted": "[p]in", "description": "voiceless bilabial stop" },
+            { "ipa": "f",  "example": "fin",    "highlighted": "[f]in", "description": "voiceless labiodental fricative" },
+            { "ipa": "θ",  "example": "thin",   "highlighted": "[th]in", "description": "voiceless dental fricative" },
+            { "ipa": "t",  "example": "tin",    "highlighted": "[t]in", "description": "voiceless alveolar stop" },
+            { "ipa": "s",  "example": "sin",    "highlighted": "[s]in", "description": "voiceless alveolar fricative" },
+            { "ipa": "ʃ",  "example": "shin",   "highlighted": "[sh]in", "description": "voiceless postalveolar fricative" },
+            { "ipa": "tʃ", "example": "chin",   "highlighted": "[ch]in", "description": "voiceless postalveolar affricate" },
+            { "ipa": "k",  "example": "kin",    "highlighted": "[k]in", "description": "voiceless velar stop" },
+            { "ipa": "h",  "example": "hint",   "highlighted": "[h]int", "description": "voiceless glottal fricative" }
           ],
           [
-            { "ipa": "b",  "example": "bin",    "highlighted": "[b]in",     "needsSchwa": true, "description": "voiced bilabial stop" },
-            { "ipa": "v",  "example": "vim",    "highlighted": "[v]im",     "needsSchwa": true, "description": "voiced labiodental fricative" },
-            { "ipa": "ð",  "example": "this",   "highlighted": "[th]is",    "needsSchwa": true, "description": "voiced dental fricative" },
-            { "ipa": "d",  "example": "din",    "highlighted": "[d]in",     "needsSchwa": true, "description": "voiced alveolar stop" },
-            { "ipa": "z",  "example": "zoo",    "highlighted": "[z]oo",     "needsSchwa": true, "description": "voiced alveolar fricative" },
-            { "ipa": "ʒ",  "example": "vision", "highlighted": "vi[s]ion",  "needsSchwa": true, "description": "voiced postalveolar fricative" },
-            { "ipa": "dʒ", "example": "gin",    "highlighted": "[g]in",     "needsSchwa": true, "description": "voiced postalveolar affricate" },
-            { "ipa": "g",  "example": "give",   "highlighted": "[g]ive",    "needsSchwa": true, "description": "voiced velar stop" },
+            { "ipa": "b",  "example": "bin",    "highlighted": "[b]in", "description": "voiced bilabial stop" },
+            { "ipa": "v",  "example": "vim",    "highlighted": "[v]im", "description": "voiced labiodental fricative" },
+            { "ipa": "ð",  "example": "this",   "highlighted": "[th]is", "description": "voiced dental fricative" },
+            { "ipa": "d",  "example": "din",    "highlighted": "[d]in", "description": "voiced alveolar stop" },
+            { "ipa": "z",  "example": "zoo",    "highlighted": "[z]oo", "description": "voiced alveolar fricative" },
+            { "ipa": "ʒ",  "example": "vision", "highlighted": "vi[s]ion", "description": "voiced postalveolar fricative" },
+            { "ipa": "dʒ", "example": "gin",    "highlighted": "[g]in", "description": "voiced postalveolar affricate" },
+            { "ipa": "g",  "example": "give",   "highlighted": "[g]ive", "description": "voiced velar stop" },
             null
           ],
           [
-            { "ipa": "m",  "example": "map",    "highlighted": "[m]ap",     "needsSchwa": true, "description": "bilabial nasal" },
-            { "ipa": "n",  "example": "nap",    "highlighted": "[n]ap",     "needsSchwa": true, "description": "alveolar nasal" },
+            { "ipa": "m",  "example": "map",    "highlighted": "[m]ap", "description": "bilabial nasal" },
+            { "ipa": "n",  "example": "nap",    "highlighted": "[n]ap", "description": "alveolar nasal" },
             { "ipa": "ŋ",  "example": "sing",   "highlighted": "si[ng]",                        "description": "velar nasal" },
-            { "ipa": "w",  "example": "win",    "highlighted": "[w]in",     "needsSchwa": true, "description": "labial-velar approximant" },
-            { "ipa": "l",  "example": "lip",    "highlighted": "[l]ip",     "needsSchwa": true, "description": "alveolar lateral approximant" },
-            { "ipa": "r",  "example": "rip",    "highlighted": "[r]ip",     "needsSchwa": true, "description": "alveolar approximant (written r, pronounced [ɹ])" },
-            { "ipa": "j",  "example": "yes",    "highlighted": "[y]es",     "needsSchwa": true, "description": "palatal approximant" }
+            { "ipa": "w",  "example": "win",    "highlighted": "[w]in", "description": "labial-velar approximant" },
+            { "ipa": "l",  "example": "lip",    "highlighted": "[l]ip", "description": "alveolar lateral approximant" },
+            { "ipa": "r",  "example": "rip",    "highlighted": "[r]ip", "description": "alveolar approximant (written r, pronounced [ɹ])" },
+            { "ipa": "j",  "example": "yes",    "highlighted": "[y]es", "description": "palatal approximant" }
           ]
         ]
       }
@@ -108,7 +108,7 @@ export const LANGUAGE_DATA = {
     "defaultVoice": "male",
     "notes": [
       { "topic": "Accent", "text": "General American, the accent described in American dictionaries." },
-      { "topic": "Layout", "text": "Same grid as the British chart, so each keyword sits in the same cell across variants. R-colored vowels have their own block because they are a defining feature of American English." },
+      { "topic": "Layout", "text": "Same grid as the British chart, so each keyword sits in the same cell across variants. near, cure and square (ɪɚ ʊɚ ɛɚ) sit where the British centring diphthongs (ɪə ʊə eə) sit. The other r-colored vowels (letter, north, start) have no British equivalent, so they have their own block. lot uses ɑ because most Americans don't distinguish it from palm." },
       { "topic": "Symbols", "text": "ɛ for DRESS (American dictionary convention); ɝ for stressed NURSE and ɚ for the unstressed vowel in letter. ɔ (thought) is kept although many Americans merge it with ɑ (the cot-caught merger)." },
       { "topic": "Diphthongs", "text": "English diphthongs use the established English-teaching symbols (eɪ, aɪ, oʊ) rather than the j/w glide notation used for the other languages, so learners can match them to dictionaries." },
       { "topic": "Not shown", "text": "The flap in butter ([ɾ]) and other allophones: this chart shows phonemes." }
@@ -136,26 +136,30 @@ export const LANGUAGE_DATA = {
           [
             { "ipa": "æ", "example": "trap", "highlighted": "tr[a]p", "description": "near-open front unrounded vowel" },
             { "ipa": "ʌ", "example": "strut", "highlighted": "str[u]t", "description": "open-mid back unrounded vowel" },
-            { "ipa": "ɑ", "example": "lot", "highlighted": "l[o]t", "description": "open back unrounded vowel" },
-            null
+            null,
+            { "ipa": "ɑ", "example": "lot", "highlighted": "l[o]t", "description": "open back unrounded vowel" }
           ]
         ]
       },
       {
         "title": "Diphthongs",
+        "subtitle": "Columns: r-colored (→ɚ) / closing to ɪ / closing to ʊ. Same cells as the British chart",
         "category": "diphthong",
-        "at": [1, 6],
+        "at": [1, 7],
         "subtype": "diphthong",
         "rows": [
           [
+            { "ipa": "ɪɚ", "example": "near", "highlighted": "n[ea]r", "description": "near r-colored" },
             { "ipa": "eɪ", "example": "face", "highlighted": "f[a]ce", "description": "closing diphthong to [ɪ]" },
             null
           ],
           [
+            { "ipa": "ʊɚ", "example": "cure", "highlighted": "c[ure]", "description": "cure r-colored" },
             { "ipa": "ɔɪ", "example": "choice", "highlighted": "ch[oi]ce", "description": "closing diphthong to [ɪ]" },
             { "ipa": "oʊ", "example": "goat", "highlighted": "g[oa]t", "description": "closing diphthong to [ʊ]" }
           ],
           [
+            { "ipa": "ɛɚ", "example": "square", "highlighted": "squ[are]", "description": "square r-colored" },
             { "ipa": "aɪ", "example": "price", "highlighted": "pr[i]ce", "description": "closing diphthong to [ɪ]" },
             { "ipa": "aʊ", "example": "mouth", "highlighted": "m[ou]th", "description": "closing diphthong to [ʊ]" }
           ]
@@ -163,23 +167,16 @@ export const LANGUAGE_DATA = {
       },
       {
         "title": "R-colored Vowels",
-        "subtitle": "Rows by starting height; ɚ is the unstressed r-colored vowel",
+        "subtitle": "ɚ is the unstressed r-colored vowel; rows by height",
         "category": "vowel",
-        "at": [1, 9],
+        "at": [1, 11],
         "subtype": "oral",
         "rows": [
           [
-            { "ipa": "ɪɚ", "example": "near", "highlighted": "n[ea]r", "description": "near r-colored" },
-            null,
-            { "ipa": "ʊɚ", "example": "cure", "highlighted": "c[ure]", "description": "cure r-colored" }
-          ],
-          [
-            { "ipa": "ɛɚ", "example": "square", "highlighted": "squ[are]", "description": "square r-colored" },
             { "ipa": "ɚ", "example": "letter", "highlighted": "lett[er]", "description": "unstressed r-colored mid central vowel" },
             { "ipa": "ɔɚ", "example": "north", "highlighted": "n[or]th", "description": "north / force r-colored" }
           ],
           [
-            null,
             null,
             { "ipa": "ɑɚ", "example": "start", "highlighted": "st[ar]t", "description": "start r-colored" }
           ]
@@ -192,35 +189,35 @@ export const LANGUAGE_DATA = {
         "rowSubtypes": ["unvoiced", "voiced", "sonorant"],
         "rows": [
           [
-            { "ipa": "p", "example": "pin", "highlighted": "[p]in", "needsSchwa": true, "description": "voiceless bilabial stop" },
-            { "ipa": "f", "example": "fin", "highlighted": "[f]in", "needsSchwa": true, "description": "voiceless labiodental fricative" },
-            { "ipa": "θ", "example": "thin", "highlighted": "[th]in", "needsSchwa": true, "description": "voiceless dental fricative" },
-            { "ipa": "t", "example": "tin", "highlighted": "[t]in", "needsSchwa": true, "description": "voiceless alveolar stop" },
-            { "ipa": "s", "example": "sin", "highlighted": "[s]in", "needsSchwa": true, "description": "voiceless alveolar fricative" },
-            { "ipa": "ʃ", "example": "shin", "highlighted": "[sh]in", "needsSchwa": true, "description": "voiceless postalveolar fricative" },
-            { "ipa": "tʃ", "example": "chin", "highlighted": "[ch]in", "needsSchwa": true, "description": "voiceless postalveolar affricate" },
-            { "ipa": "k", "example": "kin", "highlighted": "[k]in", "needsSchwa": true, "description": "voiceless velar stop" },
-            { "ipa": "h", "example": "hint", "highlighted": "[h]int", "needsSchwa": true, "description": "voiceless glottal fricative" }
+            { "ipa": "p", "example": "pin", "highlighted": "[p]in", "description": "voiceless bilabial stop" },
+            { "ipa": "f", "example": "fin", "highlighted": "[f]in", "description": "voiceless labiodental fricative" },
+            { "ipa": "θ", "example": "thin", "highlighted": "[th]in", "description": "voiceless dental fricative" },
+            { "ipa": "t", "example": "tin", "highlighted": "[t]in", "description": "voiceless alveolar stop" },
+            { "ipa": "s", "example": "sin", "highlighted": "[s]in", "description": "voiceless alveolar fricative" },
+            { "ipa": "ʃ", "example": "shin", "highlighted": "[sh]in", "description": "voiceless postalveolar fricative" },
+            { "ipa": "tʃ", "example": "chin", "highlighted": "[ch]in", "description": "voiceless postalveolar affricate" },
+            { "ipa": "k", "example": "kin", "highlighted": "[k]in", "description": "voiceless velar stop" },
+            { "ipa": "h", "example": "hint", "highlighted": "[h]int", "description": "voiceless glottal fricative" }
           ],
           [
-            { "ipa": "b", "example": "bin", "highlighted": "[b]in", "needsSchwa": true, "description": "voiced bilabial stop" },
-            { "ipa": "v", "example": "vim", "highlighted": "[v]im", "needsSchwa": true, "description": "voiced labiodental fricative" },
-            { "ipa": "ð", "example": "this", "highlighted": "[th]is", "needsSchwa": true, "description": "voiced dental fricative" },
-            { "ipa": "d", "example": "din", "highlighted": "[d]in", "needsSchwa": true, "description": "voiced alveolar stop" },
-            { "ipa": "z", "example": "zoo", "highlighted": "[z]oo", "needsSchwa": true, "description": "voiced alveolar fricative" },
-            { "ipa": "ʒ", "example": "vision", "highlighted": "vi[s]ion", "needsSchwa": true, "description": "voiced postalveolar fricative" },
-            { "ipa": "dʒ", "example": "gin", "highlighted": "[g]in", "needsSchwa": true, "description": "voiced postalveolar affricate" },
-            { "ipa": "g", "example": "give", "highlighted": "[g]ive", "needsSchwa": true, "description": "voiced velar stop" },
+            { "ipa": "b", "example": "bin", "highlighted": "[b]in", "description": "voiced bilabial stop" },
+            { "ipa": "v", "example": "vim", "highlighted": "[v]im", "description": "voiced labiodental fricative" },
+            { "ipa": "ð", "example": "this", "highlighted": "[th]is", "description": "voiced dental fricative" },
+            { "ipa": "d", "example": "din", "highlighted": "[d]in", "description": "voiced alveolar stop" },
+            { "ipa": "z", "example": "zoo", "highlighted": "[z]oo", "description": "voiced alveolar fricative" },
+            { "ipa": "ʒ", "example": "vision", "highlighted": "vi[s]ion", "description": "voiced postalveolar fricative" },
+            { "ipa": "dʒ", "example": "gin", "highlighted": "[g]in", "description": "voiced postalveolar affricate" },
+            { "ipa": "g", "example": "give", "highlighted": "[g]ive", "description": "voiced velar stop" },
             null
           ],
           [
-            { "ipa": "m", "example": "map", "highlighted": "[m]ap", "needsSchwa": true, "description": "bilabial nasal" },
-            { "ipa": "n", "example": "nap", "highlighted": "[n]ap", "needsSchwa": true, "description": "alveolar nasal" },
+            { "ipa": "m", "example": "map", "highlighted": "[m]ap", "description": "bilabial nasal" },
+            { "ipa": "n", "example": "nap", "highlighted": "[n]ap", "description": "alveolar nasal" },
             { "ipa": "ŋ", "example": "sing", "highlighted": "si[ng]", "description": "velar nasal" },
-            { "ipa": "w", "example": "win", "highlighted": "[w]in", "needsSchwa": true, "description": "labial-velar approximant" },
-            { "ipa": "l", "example": "lip", "highlighted": "[l]ip", "needsSchwa": true, "description": "alveolar lateral approximant" },
-            { "ipa": "ɹ", "example": "rip", "highlighted": "[r]ip", "needsSchwa": true, "description": "alveolar approximant" },
-            { "ipa": "j", "example": "yes", "highlighted": "[y]es", "needsSchwa": true, "description": "palatal approximant" }
+            { "ipa": "w", "example": "win", "highlighted": "[w]in", "description": "labial-velar approximant" },
+            { "ipa": "l", "example": "lip", "highlighted": "[l]ip", "description": "alveolar lateral approximant" },
+            { "ipa": "ɹ", "example": "rip", "highlighted": "[r]ip", "description": "alveolar approximant" },
+            { "ipa": "j", "example": "yes", "highlighted": "[y]es", "description": "palatal approximant" }
           ]
         ]
       }
@@ -291,35 +288,35 @@ export const LANGUAGE_DATA = {
       "rowSubtypes": ["unvoiced", "voiced", "sonorant"],
       "rows": [
         [
-          { "ipa": "p", "example": "pin", "highlighted": "[p]in", "needsSchwa": true, "description": "voiceless bilabial stop" },
-          { "ipa": "f", "example": "fin", "highlighted": "[f]in", "needsSchwa": true, "description": "voiceless labiodental fricative" },
-          { "ipa": "θ", "example": "thin", "highlighted": "[th]in", "needsSchwa": true, "description": "voiceless dental fricative" },
-          { "ipa": "t", "example": "tin", "highlighted": "[t]in", "needsSchwa": true, "description": "voiceless alveolar stop" },
-          { "ipa": "s", "example": "sin", "highlighted": "[s]in", "needsSchwa": true, "description": "voiceless alveolar fricative" },
-          { "ipa": "ʃ", "example": "shin", "highlighted": "[sh]in", "needsSchwa": true, "description": "voiceless postalveolar fricative" },
-          { "ipa": "tʃ", "example": "chin", "highlighted": "[ch]in", "needsSchwa": true, "description": "voiceless postalveolar affricate" },
-          { "ipa": "k", "example": "kin", "highlighted": "[k]in", "needsSchwa": true, "description": "voiceless velar stop" },
-          { "ipa": "h", "example": "hint", "highlighted": "[h]int", "needsSchwa": true, "description": "voiceless glottal fricative" }
+          { "ipa": "p", "example": "pin", "highlighted": "[p]in", "description": "voiceless bilabial stop" },
+          { "ipa": "f", "example": "fin", "highlighted": "[f]in", "description": "voiceless labiodental fricative" },
+          { "ipa": "θ", "example": "thin", "highlighted": "[th]in", "description": "voiceless dental fricative" },
+          { "ipa": "t", "example": "tin", "highlighted": "[t]in", "description": "voiceless alveolar stop" },
+          { "ipa": "s", "example": "sin", "highlighted": "[s]in", "description": "voiceless alveolar fricative" },
+          { "ipa": "ʃ", "example": "shin", "highlighted": "[sh]in", "description": "voiceless postalveolar fricative" },
+          { "ipa": "tʃ", "example": "chin", "highlighted": "[ch]in", "description": "voiceless postalveolar affricate" },
+          { "ipa": "k", "example": "kin", "highlighted": "[k]in", "description": "voiceless velar stop" },
+          { "ipa": "h", "example": "hint", "highlighted": "[h]int", "description": "voiceless glottal fricative" }
         ],
         [
-          { "ipa": "b", "example": "bin", "highlighted": "[b]in", "needsSchwa": true, "description": "voiced bilabial stop" },
-          { "ipa": "v", "example": "vim", "highlighted": "[v]im", "needsSchwa": true, "description": "voiced labiodental fricative" },
-          { "ipa": "ð", "example": "this", "highlighted": "[th]is", "needsSchwa": true, "description": "voiced dental fricative" },
-          { "ipa": "d", "example": "din", "highlighted": "[d]in", "needsSchwa": true, "description": "voiced alveolar stop" },
-          { "ipa": "z", "example": "zoo", "highlighted": "[z]oo", "needsSchwa": true, "description": "voiced alveolar fricative" },
-          { "ipa": "ʒ", "example": "vision", "highlighted": "vi[s]ion", "needsSchwa": true, "description": "voiced postalveolar fricative" },
-          { "ipa": "dʒ", "example": "gin", "highlighted": "[g]in", "needsSchwa": true, "description": "voiced postalveolar affricate" },
-          { "ipa": "g", "example": "give", "highlighted": "[g]ive", "needsSchwa": true, "description": "voiced velar stop" },
+          { "ipa": "b", "example": "bin", "highlighted": "[b]in", "description": "voiced bilabial stop" },
+          { "ipa": "v", "example": "vim", "highlighted": "[v]im", "description": "voiced labiodental fricative" },
+          { "ipa": "ð", "example": "this", "highlighted": "[th]is", "description": "voiced dental fricative" },
+          { "ipa": "d", "example": "din", "highlighted": "[d]in", "description": "voiced alveolar stop" },
+          { "ipa": "z", "example": "zoo", "highlighted": "[z]oo", "description": "voiced alveolar fricative" },
+          { "ipa": "ʒ", "example": "vision", "highlighted": "vi[s]ion", "description": "voiced postalveolar fricative" },
+          { "ipa": "dʒ", "example": "gin", "highlighted": "[g]in", "description": "voiced postalveolar affricate" },
+          { "ipa": "g", "example": "give", "highlighted": "[g]ive", "description": "voiced velar stop" },
           null
         ],
         [
-          { "ipa": "m", "example": "map", "highlighted": "[m]ap", "needsSchwa": true, "description": "bilabial nasal" },
-          { "ipa": "n", "example": "nap", "highlighted": "[n]ap", "needsSchwa": true, "description": "alveolar nasal" },
+          { "ipa": "m", "example": "map", "highlighted": "[m]ap", "description": "bilabial nasal" },
+          { "ipa": "n", "example": "nap", "highlighted": "[n]ap", "description": "alveolar nasal" },
           { "ipa": "ŋ", "example": "sing", "highlighted": "si[ng]", "description": "velar nasal" },
-          { "ipa": "w", "example": "win", "highlighted": "[w]in", "needsSchwa": true, "description": "labial-velar approximant" },
-          { "ipa": "l", "example": "lip", "highlighted": "[l]ip", "needsSchwa": true, "description": "alveolar lateral approximant" },
-          { "ipa": "ɹ", "example": "rip", "highlighted": "[r]ip", "needsSchwa": true, "description": "alveolar approximant" },
-          { "ipa": "j", "example": "yes", "highlighted": "[y]es", "needsSchwa": true, "description": "palatal approximant" }
+          { "ipa": "w", "example": "win", "highlighted": "[w]in", "description": "labial-velar approximant" },
+          { "ipa": "l", "example": "lip", "highlighted": "[l]ip", "description": "alveolar lateral approximant" },
+          { "ipa": "ɹ", "example": "rip", "highlighted": "[r]ip", "description": "alveolar approximant" },
+          { "ipa": "j", "example": "yes", "highlighted": "[y]es", "description": "palatal approximant" }
         ]
       ]
     }
@@ -393,13 +390,13 @@ export const LANGUAGE_DATA = {
       "rowSubtypes": ["unvoiced", "voiced", "sonorant"],
       "rows": [
         [
-          { "ipa": "p", "example": "padre", "highlighted": "[p]adre", "needsSchwa": true, "description": "voiceless bilabial stop" },
+          { "ipa": "p", "example": "padre", "highlighted": "[p]adre", "description": "voiceless bilabial stop" },
           { "ipa": "f", "example": "foco", "highlighted": "[f]oco", "description": "voiceless labiodental fricative" },
           { "ipa": "θ", "example": "cero", "highlighted": "[c]ero", "description": "voiceless dental fricative (Castilian)" },
-          { "ipa": "t", "example": "toro", "highlighted": "[t]oro", "needsSchwa": true, "description": "voiceless dental stop" },
+          { "ipa": "t", "example": "toro", "highlighted": "[t]oro", "description": "voiceless dental stop" },
           { "ipa": "s", "example": "sol", "highlighted": "[s]ol", "description": "voiceless alveolar fricative" },
-          { "ipa": "tʃ", "example": "chico", "highlighted": "[ch]ico", "needsSchwa": true, "description": "voiceless postalveolar affricate" },
-          { "ipa": "k", "example": "casa", "highlighted": "[c]asa", "needsSchwa": true, "description": "voiceless velar stop" },
+          { "ipa": "tʃ", "example": "chico", "highlighted": "[ch]ico", "description": "voiceless postalveolar affricate" },
+          { "ipa": "k", "example": "casa", "highlighted": "[c]asa", "description": "voiceless velar stop" },
           { "ipa": "x", "example": "jota", "highlighted": "[j]ota", "description": "voiceless velar fricative" }
         ],
         [
@@ -499,12 +496,12 @@ export const LANGUAGE_DATA = {
       "rowSubtypes": ["unvoiced", "voiced", "sonorant"],
       "rows": [
         [
-          { "ipa": "p", "example": "pain", "highlighted": "[p]ain", "needsSchwa": true, "description": "voiceless bilabial stop" },
+          { "ipa": "p", "example": "pain", "highlighted": "[p]ain", "description": "voiceless bilabial stop" },
           { "ipa": "f", "example": "feu", "highlighted": "[f]eu", "description": "voiceless labiodental fricative" },
-          { "ipa": "t", "example": "tu", "highlighted": "[t]u", "needsSchwa": true, "description": "voiceless dental stop" },
+          { "ipa": "t", "example": "tu", "highlighted": "[t]u", "description": "voiceless dental stop" },
           { "ipa": "s", "example": "sous", "highlighted": "[s]ous", "description": "voiceless alveolar fricative" },
           { "ipa": "ʃ", "example": "chat", "highlighted": "[ch]at", "description": "voiceless postalveolar fricative" },
-          { "ipa": "k", "example": "cœur", "highlighted": "[c]œur", "needsSchwa": true, "description": "voiceless velar stop" }
+          { "ipa": "k", "example": "cœur", "highlighted": "[c]œur", "description": "voiceless velar stop" }
         ],
         [
           { "ipa": "b", "example": "bain", "highlighted": "[b]ain", "description": "voiced bilabial stop" },
@@ -535,7 +532,7 @@ export const LANGUAGE_DATA = {
   "defaultVoice": "male",
   "notes": [
     { "topic": "Accent", "text": "Standard Italian." },
-    { "topic": "Geminates", "text": "Double consonants are a separate, meaning-changing feature in Italian (fato / fatto), so a selection is shown in their own block." },
+    { "topic": "Geminates", "text": "Double consonants are a separate, meaning-changing feature in Italian (fato / fatto), so a selection is shown in their own block. They are played between two a vowels (a-pp-a), because a long consonant can only be heard between vowels." },
     { "topic": "Symbols", "text": "ts and dz are both spelled z (zucchero, zero). Diphthongs use the j/w glide notation (aj, ja, wɔ)." }
   ],
   "sections": [
@@ -594,14 +591,14 @@ export const LANGUAGE_DATA = {
       "rowSubtypes": ["unvoiced", "voiced", "sonorant"],
       "rows": [
         [
-          { "ipa": "p", "example": "pane", "highlighted": "[p]ane", "needsSchwa": true, "description": "voiceless bilabial stop" },
+          { "ipa": "p", "example": "pane", "highlighted": "[p]ane", "description": "voiceless bilabial stop" },
           { "ipa": "f", "example": "fare", "highlighted": "[f]are", "description": "voiceless labiodental fricative" },
-          { "ipa": "t", "example": "tempo", "highlighted": "[t]empo", "needsSchwa": true, "description": "voiceless dental stop" },
-          { "ipa": "ts", "example": "zucchero", "highlighted": "[z]ucchero", "needsSchwa": true, "description": "voiceless alveolar affricate" },
+          { "ipa": "t", "example": "tempo", "highlighted": "[t]empo", "description": "voiceless dental stop" },
+          { "ipa": "ts", "example": "zucchero", "highlighted": "[z]ucchero", "description": "voiceless alveolar affricate" },
           { "ipa": "s", "example": "sole", "highlighted": "[s]ole", "description": "voiceless alveolar fricative" },
           { "ipa": "ʃ", "example": "scena", "highlighted": "[sc]ena", "description": "voiceless postalveolar fricative" },
-          { "ipa": "tʃ", "example": "ciao", "highlighted": "[c]iao", "needsSchwa": true, "description": "voiceless postalveolar affricate" },
-          { "ipa": "k", "example": "casa", "highlighted": "[c]asa", "needsSchwa": true, "description": "voiceless velar stop" }
+          { "ipa": "tʃ", "example": "ciao", "highlighted": "[c]iao", "description": "voiceless postalveolar affricate" },
+          { "ipa": "k", "example": "casa", "highlighted": "[c]asa", "description": "voiceless velar stop" }
         ],
         [
           { "ipa": "b", "example": "bello", "highlighted": "[b]ello", "description": "voiced bilabial stop" },
@@ -624,7 +621,7 @@ export const LANGUAGE_DATA = {
       ]
     },
     {
-      "title": "Geminate Consonants",
+      "title": "Geminate Consonants", "frame": ["a", "a"],
       "category": "consonant",
       "at": [7, 1],
       "rowSubtypes": ["unvoiced", "voiced"],
@@ -691,13 +688,13 @@ export const LANGUAGE_DATA = {
       "rowSubtypes": ["unvoiced", "voiced", "sonorant"],
       "rows": [
         [
-          { "ipa": "p", "example": "para", "highlighted": "[p]ara", "needsSchwa": true, "description": "voiceless bilabial stop" },
+          { "ipa": "p", "example": "para", "highlighted": "[p]ara", "description": "voiceless bilabial stop" },
           { "ipa": "f", "example": "fener", "highlighted": "[f]ener", "description": "voiceless labiodental fricative" },
-          { "ipa": "t", "example": "tak", "highlighted": "[t]ak", "needsSchwa": true, "description": "voiceless alveolar stop" },
+          { "ipa": "t", "example": "tak", "highlighted": "[t]ak", "description": "voiceless alveolar stop" },
           { "ipa": "s", "example": "sarı", "highlighted": "[s]arı", "description": "voiceless alveolar fricative" },
           { "ipa": "ʃ", "example": "şarap", "highlighted": "[ş]arap", "description": "voiceless postalveolar fricative" },
-          { "ipa": "tʃ", "example": "çay", "highlighted": "[ç]ay", "needsSchwa": true, "description": "voiceless postalveolar affricate" },
-          { "ipa": "k", "example": "kol", "highlighted": "[k]ol", "needsSchwa": true, "description": "voiceless velar stop" },
+          { "ipa": "tʃ", "example": "çay", "highlighted": "[ç]ay", "description": "voiceless postalveolar affricate" },
+          { "ipa": "k", "example": "kol", "highlighted": "[k]ol", "description": "voiceless velar stop" },
           { "ipa": "h", "example": "hava", "highlighted": "[h]ava", "description": "voiceless glottal fricative" }
         ],
         [
@@ -789,12 +786,12 @@ export const LANGUAGE_DATA = {
       "rowSubtypes": ["unvoiced", "voiced"],
       "rows": [
         [
-          { "ipa": "p", "example": "пар par", "highlighted": "[p]ar", "needsSchwa": true, "description": "voiceless bilabial stop (hard)" },
-          { "ipa": "pʲ", "example": "пять pyat'", "highlighted": "[p]yat'", "needsSchwa": true, "description": "voiceless bilabial stop (soft)" },
-          { "ipa": "t", "example": "там tam", "highlighted": "[t]am", "needsSchwa": true, "description": "voiceless alveolar stop (hard)" },
-          { "ipa": "tʲ", "example": "тень ten'", "highlighted": "[t]en'", "needsSchwa": true, "description": "voiceless alveolar stop (soft)" },
-          { "ipa": "k", "example": "кот kot", "highlighted": "[k]ot", "needsSchwa": true, "description": "voiceless velar stop (hard)" },
-          { "ipa": "kʲ", "example": "кит kit", "highlighted": "[k]it", "needsSchwa": true, "description": "voiceless velar stop (soft)" }
+          { "ipa": "p", "example": "пар par", "highlighted": "[p]ar", "description": "voiceless bilabial stop (hard)" },
+          { "ipa": "pʲ", "example": "пять pyat'", "highlighted": "[p]yat'", "description": "voiceless bilabial stop (soft)" },
+          { "ipa": "t", "example": "там tam", "highlighted": "[t]am", "description": "voiceless alveolar stop (hard)" },
+          { "ipa": "tʲ", "example": "тень ten'", "highlighted": "[t]en'", "description": "voiceless alveolar stop (soft)" },
+          { "ipa": "k", "example": "кот kot", "highlighted": "[k]ot", "description": "voiceless velar stop (hard)" },
+          { "ipa": "kʲ", "example": "кит kit", "highlighted": "[k]it", "description": "voiceless velar stop (soft)" }
         ],
         [
           { "ipa": "b", "example": "был byl", "highlighted": "[b]yl", "description": "voiced bilabial stop (hard)" },
@@ -837,10 +834,10 @@ export const LANGUAGE_DATA = {
       "rowSubtypes": ["unvoiced", "voiced"],
       "rows": [
         [
-          { "ipa": "ts", "example": "цепь tsep'", "highlighted": "[ts]ep'", "needsSchwa": true, "description": "voiceless alveolar affricate (always hard)" },
+          { "ipa": "ts", "example": "цепь tsep'", "highlighted": "[ts]ep'", "description": "voiceless alveolar affricate (always hard)" },
           { "ipa": "ʂ", "example": "шум shum", "highlighted": "[sh]um", "description": "voiceless retroflex fricative (always hard)" },
           { "ipa": "ɕː", "example": "щи shchi", "highlighted": "[shch]i", "description": "long voiceless alveolopalatal fricative (always soft)" },
-          { "ipa": "tɕ", "example": "час chas", "highlighted": "[ch]as", "needsSchwa": true, "description": "voiceless alveolopalatal affricate (always soft)" }
+          { "ipa": "tɕ", "example": "час chas", "highlighted": "[ch]as", "description": "voiceless alveolopalatal affricate (always soft)" }
         ],
         [
           null,
@@ -983,10 +980,10 @@ export const LANGUAGE_DATA = {
       "rowSubtypes": ["unvoiced", "voiced", "sonorant"],
       "rows": [
         [
-          { "ipa": "p", "example": "pão", "highlighted": "[p]ão", "needsSchwa": true, "description": "voiceless bilabial stop" },
-          { "ipa": "t", "example": "tudo", "highlighted": "[t]udo", "needsSchwa": true, "description": "voiceless alveolar stop" },
-          { "ipa": "k", "example": "casa", "highlighted": "[c]asa", "needsSchwa": true, "description": "voiceless velar stop" },
-          { "ipa": "tʃ", "example": "tia", "highlighted": "[t]ia", "needsSchwa": true, "description": "voiceless postalveolar affricate (before i)" },
+          { "ipa": "p", "example": "pão", "highlighted": "[p]ão", "description": "voiceless bilabial stop" },
+          { "ipa": "t", "example": "tudo", "highlighted": "[t]udo", "description": "voiceless alveolar stop" },
+          { "ipa": "k", "example": "casa", "highlighted": "[c]asa", "description": "voiceless velar stop" },
+          { "ipa": "tʃ", "example": "tia", "highlighted": "[t]ia", "description": "voiceless postalveolar affricate (before i)" },
           { "ipa": "f", "example": "fazer", "highlighted": "[f]azer", "description": "voiceless labiodental fricative" },
           { "ipa": "s", "example": "sol", "highlighted": "[s]ol", "description": "voiceless alveolar fricative" },
           { "ipa": "ʃ", "example": "chá", "highlighted": "[ch]á", "description": "voiceless postalveolar fricative" }
@@ -1105,20 +1102,20 @@ export const LANGUAGE_DATA = {
       "rowSubtypes": ["unaspirated", "aspirated", "unaspirated", "unaspirated"],
       "rows": [
         [
-          { "ipa": "p", "example": "八 bā (eight)", "highlighted": "[b]ā", "needsSchwa": true, "description": "unaspirated bilabial stop" },
-          { "ipa": "t", "example": "大 dà (big)", "highlighted": "[d]à", "needsSchwa": true, "description": "unaspirated alveolar stop" },
-          { "ipa": "ts", "example": "早 zǎo (early)", "highlighted": "[z]ǎo", "needsSchwa": true, "description": "unaspirated alveolar affricate" },
-          { "ipa": "tʂ", "example": "中 zhōng (middle)", "highlighted": "[zh]ōng", "needsSchwa": true, "description": "unaspirated retroflex affricate" },
-          { "ipa": "tɕ", "example": "家 jiā (home)", "highlighted": "[j]iā", "needsSchwa": true, "description": "unaspirated alveolo-palatal affricate" },
-          { "ipa": "k", "example": "个 gè (one)", "highlighted": "[g]è", "needsSchwa": true, "description": "unaspirated velar stop" }
+          { "ipa": "p", "example": "八 bā (eight)", "highlighted": "[b]ā", "description": "unaspirated bilabial stop" },
+          { "ipa": "t", "example": "大 dà (big)", "highlighted": "[d]à", "description": "unaspirated alveolar stop" },
+          { "ipa": "ts", "example": "早 zǎo (early)", "highlighted": "[z]ǎo", "description": "unaspirated alveolar affricate" },
+          { "ipa": "tʂ", "example": "中 zhōng (middle)", "highlighted": "[zh]ōng", "description": "unaspirated retroflex affricate" },
+          { "ipa": "tɕ", "example": "家 jiā (home)", "highlighted": "[j]iā", "description": "unaspirated alveolo-palatal affricate" },
+          { "ipa": "k", "example": "个 gè (one)", "highlighted": "[g]è", "description": "unaspirated velar stop" }
         ],
         [
-          { "ipa": "pʰ", "example": "怕 pà (fear)", "highlighted": "[p]à", "needsSchwa": true, "description": "aspirated bilabial stop" },
-          { "ipa": "tʰ", "example": "他 tā (he)", "highlighted": "[t]ā", "needsSchwa": true, "description": "aspirated alveolar stop" },
-          { "ipa": "tsʰ", "example": "草 cǎo (grass)", "highlighted": "[c]ǎo", "needsSchwa": true, "description": "aspirated alveolar affricate" },
-          { "ipa": "tʂʰ", "example": "车 chē (car)", "highlighted": "[ch]ē", "needsSchwa": true, "description": "aspirated retroflex affricate" },
-          { "ipa": "tɕʰ", "example": "七 qī (seven)", "highlighted": "[q]ī", "needsSchwa": true, "description": "aspirated alveolo-palatal affricate" },
-          { "ipa": "kʰ", "example": "卡 kǎ (card)", "highlighted": "[k]ǎ", "needsSchwa": true, "description": "aspirated velar stop" }
+          { "ipa": "pʰ", "example": "怕 pà (fear)", "highlighted": "[p]à", "description": "aspirated bilabial stop" },
+          { "ipa": "tʰ", "example": "他 tā (he)", "highlighted": "[t]ā", "description": "aspirated alveolar stop" },
+          { "ipa": "tsʰ", "example": "草 cǎo (grass)", "highlighted": "[c]ǎo", "description": "aspirated alveolar affricate" },
+          { "ipa": "tʂʰ", "example": "车 chē (car)", "highlighted": "[ch]ē", "description": "aspirated retroflex affricate" },
+          { "ipa": "tɕʰ", "example": "七 qī (seven)", "highlighted": "[q]ī", "description": "aspirated alveolo-palatal affricate" },
+          { "ipa": "kʰ", "example": "卡 kǎ (card)", "highlighted": "[k]ǎ", "description": "aspirated velar stop" }
         ],
         [
           { "ipa": "f", "example": "发 fā (send)", "highlighted": "[f]ā", "description": "voiceless labiodental fricative" },
@@ -1162,7 +1159,7 @@ export const LANGUAGE_DATA = {
   "notes": [
     { "topic": "Romanisation", "text": "Hepburn, the standard English-language romanisation, with macrons for long vowels (ō, ū, ā). Long i is written ii, and せんせい is written sensei although it is pronounced [seɴseː]." },
     { "topic": "z and j", "text": "At the start of a word z and j are affricates [dz dʑ] (ざる, じかん); between vowels they are fricatives [z ʑ] (かぜ, かじ). Both forms are shown because learners hear both." },
-    { "topic": "Moraic ん", "text": "ん is one sound that changes with the next consonant (m before p, ŋ before k, ɴ at the end of a word), so its forms have their own block." },
+    { "topic": "Moraic ん", "text": "ん is one sound that changes with the next consonant (m before p, ŋ before k, ɴ at the end of a word), so its forms have their own block. Each is played inside a short frame (a-m-pa, a-n-ta, a-ng-ga, a-n), because none of them occurs on its own." },
     { "topic": "Symbols", "text": "ɯ is the usual symbol for Japanese u, which is less rounded than English u. ç (ひ) and ɸ (ふ) are the forms h takes before i and u." }
   ],
   "sections": [
@@ -1201,15 +1198,15 @@ export const LANGUAGE_DATA = {
       "rowSubtypes": ["unvoiced", "voiced", "sonorant"],
       "rows": [
         [
-          { "ipa": "p", "example": "ぱん pan", "highlighted": "[p]an", "needsSchwa": true, "description": "voiceless bilabial stop" },
+          { "ipa": "p", "example": "ぱん pan", "highlighted": "[p]an", "description": "voiceless bilabial stop" },
           { "ipa": "ɸ", "example": "ふね fune", "highlighted": "[f]une", "description": "voiceless bilabial fricative" },
-          { "ipa": "t", "example": "たこ tako", "highlighted": "[t]ako", "needsSchwa": true, "description": "voiceless alveolar stop" },
-          { "ipa": "ts", "example": "つき tsuki", "highlighted": "[ts]uki", "needsSchwa": true, "description": "voiceless alveolar affricate" },
+          { "ipa": "t", "example": "たこ tako", "highlighted": "[t]ako", "description": "voiceless alveolar stop" },
+          { "ipa": "ts", "example": "つき tsuki", "highlighted": "[ts]uki", "description": "voiceless alveolar affricate" },
           { "ipa": "s", "example": "さけ sake", "highlighted": "[s]ake", "description": "voiceless alveolar fricative" },
-          { "ipa": "tɕ", "example": "ちず chizu", "highlighted": "[ch]izu", "needsSchwa": true, "description": "voiceless alveolo-palatal affricate" },
+          { "ipa": "tɕ", "example": "ちず chizu", "highlighted": "[ch]izu", "description": "voiceless alveolo-palatal affricate" },
           { "ipa": "ɕ", "example": "しお shio", "highlighted": "[sh]io", "description": "voiceless alveolo-palatal fricative" },
           { "ipa": "ç", "example": "ひと hito", "highlighted": "[h]ito", "description": "voiceless palatal fricative" },
-          { "ipa": "k", "example": "かき kaki", "highlighted": "[k]aki", "needsSchwa": true, "description": "voiceless velar stop" },
+          { "ipa": "k", "example": "かき kaki", "highlighted": "[k]aki", "description": "voiceless velar stop" },
           { "ipa": "h", "example": "はな hana", "highlighted": "[h]ana", "description": "voiceless glottal fricative" }
         ],
         [
@@ -1242,15 +1239,15 @@ export const LANGUAGE_DATA = {
       "subtype": "sonorant",
       "rows": [
         [
-          { "ipa": "m", "example": "さんぽ sanpo", "highlighted": "sa[n]po", "description": "bilabial (moraic ん before p/b)" },
-          { "ipa": "n", "example": "ほんとう hontō", "highlighted": "ho[n]tō", "description": "alveolar (moraic ん before t/d/n)" },
-          { "ipa": "ŋ", "example": "りんご ringo", "highlighted": "ri[n]go", "description": "velar (moraic ん before k/g)" },
-          { "ipa": "ɴ", "example": "ほん hon", "highlighted": "ho[n]", "description": "uvular nasal (moraic ん)" }
+          { "ipa": "m", "example": "さんぽ sanpo", "highlighted": "sa[n]po", "description": "bilabial (moraic ん before p/b)", "frame": ["a", "pa"] },
+          { "ipa": "n", "example": "ほんとう hontō", "highlighted": "ho[n]tō", "description": "alveolar (moraic ん before t/d/n)", "frame": ["a", "ta"] },
+          { "ipa": "ŋ", "example": "りんご ringo", "highlighted": "ri[n]go", "description": "velar (moraic ん before k/g)", "frame": ["a", "ga"] },
+          { "ipa": "ɴ", "example": "ほん hon", "highlighted": "ho[n]", "description": "uvular nasal (moraic ん)", "frame": ["a", ""] }
         ]
       ]
     },
     {
-      "title": "Geminate Consonants",
+      "title": "Geminate Consonants", "frame": ["a", "a"],
       "category": "consonant",
       "at": [7, 7],
       "subtype": "unvoiced",
@@ -1306,11 +1303,11 @@ export const LANGUAGE_DATA = {
       "rows": [
         [
           null,
-          { "ipa": "t", "example": "تين tīn", "highlighted": "[t]īn", "needsSchwa": true, "description": "voiceless alveolar stop" },
-          { "ipa": "tˤ", "example": "طير ṭayr", "highlighted": "[ṭ]ayr", "needsSchwa": true, "description": "voiceless pharyngealized alveolar stop" },
+          { "ipa": "t", "example": "تين tīn", "highlighted": "[t]īn", "description": "voiceless alveolar stop" },
+          { "ipa": "tˤ", "example": "طير ṭayr", "highlighted": "[ṭ]ayr", "description": "voiceless pharyngealized alveolar stop" },
           null,
-          { "ipa": "k", "example": "كلب kalb", "highlighted": "[k]alb", "needsSchwa": true, "description": "voiceless velar stop" },
-          { "ipa": "q", "example": "قلب qalb", "highlighted": "[q]alb", "needsSchwa": true, "description": "voiceless uvular stop" },
+          { "ipa": "k", "example": "كلب kalb", "highlighted": "[k]alb", "description": "voiceless velar stop" },
+          { "ipa": "q", "example": "قلب qalb", "highlighted": "[q]alb", "description": "voiceless uvular stop" },
           { "ipa": "ʔ", "example": "أسد ʾasad", "highlighted": "[ʾ]asad", "description": "glottal stop" }
         ],
         [
@@ -1423,18 +1420,18 @@ export const LANGUAGE_DATA = {
       "rowSubtypes": ["unvoiced", "aspirated", "voiced", "voiced", "sonorant"],
       "rows": [
         [
-          { "ipa": "p", "example": "पानी pānī", "highlighted": "[p]ānī", "needsSchwa": true, "description": "voiceless bilabial stop (unaspirated)" },
-          { "ipa": "t̪", "example": "ताज tāj", "highlighted": "[t]āj", "needsSchwa": true, "description": "voiceless dental stop (unaspirated)" },
-          { "ipa": "ʈ", "example": "टोपी ṭopī", "highlighted": "[ṭ]opī", "needsSchwa": true, "description": "voiceless retroflex stop (unaspirated)" },
-          { "ipa": "tʃ", "example": "चाय cāy", "highlighted": "[c]āy", "needsSchwa": true, "description": "voiceless postalveolar affricate" },
-          { "ipa": "k", "example": "काम kām", "highlighted": "[k]ām", "needsSchwa": true, "description": "voiceless velar stop (unaspirated)" }
+          { "ipa": "p", "example": "पानी pānī", "highlighted": "[p]ānī", "description": "voiceless bilabial stop (unaspirated)" },
+          { "ipa": "t̪", "example": "ताज tāj", "highlighted": "[t]āj", "description": "voiceless dental stop (unaspirated)" },
+          { "ipa": "ʈ", "example": "टोपी ṭopī", "highlighted": "[ṭ]opī", "description": "voiceless retroflex stop (unaspirated)" },
+          { "ipa": "tʃ", "example": "चाय cāy", "highlighted": "[c]āy", "description": "voiceless postalveolar affricate" },
+          { "ipa": "k", "example": "काम kām", "highlighted": "[k]ām", "description": "voiceless velar stop (unaspirated)" }
         ],
         [
-          { "ipa": "pʰ", "example": "फल phal", "highlighted": "[ph]al", "needsSchwa": true, "description": "voiceless bilabial stop (aspirated)" },
-          { "ipa": "t̪ʰ", "example": "थाली thālī", "highlighted": "[th]ālī", "needsSchwa": true, "description": "voiceless dental stop (aspirated)" },
-          { "ipa": "ʈʰ", "example": "ठंडा ṭhaṇḍā", "highlighted": "[ṭh]aṇḍā", "needsSchwa": true, "description": "voiceless retroflex stop (aspirated)" },
-          { "ipa": "tʃʰ", "example": "छत chat", "highlighted": "[ch]at", "needsSchwa": true, "description": "aspirated postalveolar affricate" },
-          { "ipa": "kʰ", "example": "खाना khānā", "highlighted": "[kh]ānā", "needsSchwa": true, "description": "voiceless velar stop (aspirated)" }
+          { "ipa": "pʰ", "example": "फल phal", "highlighted": "[ph]al", "description": "voiceless bilabial stop (aspirated)" },
+          { "ipa": "t̪ʰ", "example": "थाली thālī", "highlighted": "[th]ālī", "description": "voiceless dental stop (aspirated)" },
+          { "ipa": "ʈʰ", "example": "ठंडा ṭhaṇḍā", "highlighted": "[ṭh]aṇḍā", "description": "voiceless retroflex stop (aspirated)" },
+          { "ipa": "tʃʰ", "example": "छत chat", "highlighted": "[ch]at", "description": "aspirated postalveolar affricate" },
+          { "ipa": "kʰ", "example": "खाना khānā", "highlighted": "[kh]ānā", "description": "voiceless velar stop (aspirated)" }
         ],
         [
           { "ipa": "b", "example": "बस bas", "highlighted": "[b]as", "description": "voiced bilabial stop (unaspirated)" },
@@ -1564,19 +1561,19 @@ export const LANGUAGE_DATA = {
           { "ipa": "h", "example": "하다 hada (do)", "highlighted": "[h]ada", "description": "voiceless glottal fricative" }
         ],
         [
-          { "ipa": "pʰ", "example": "파도 pado (wave)", "highlighted": "[p]ado", "needsSchwa": true, "description": "aspirated bilabial stop" },
-          { "ipa": "tʰ", "example": "타다 tada (ride)", "highlighted": "[t]ada", "needsSchwa": true, "description": "aspirated alveolar stop" },
+          { "ipa": "pʰ", "example": "파도 pado (wave)", "highlighted": "[p]ado", "description": "aspirated bilabial stop" },
+          { "ipa": "tʰ", "example": "타다 tada (ride)", "highlighted": "[t]ada", "description": "aspirated alveolar stop" },
           null,
-          { "ipa": "tɕʰ", "example": "차다 chada (kick)", "highlighted": "[ch]ada", "needsSchwa": true, "description": "aspirated alveolopalatal affricate" },
-          { "ipa": "kʰ", "example": "카드 kadeu (card)", "highlighted": "[k]adeu", "needsSchwa": true, "description": "aspirated velar stop" },
+          { "ipa": "tɕʰ", "example": "차다 chada (kick)", "highlighted": "[ch]ada", "description": "aspirated alveolopalatal affricate" },
+          { "ipa": "kʰ", "example": "카드 kadeu (card)", "highlighted": "[k]adeu", "description": "aspirated velar stop" },
           null
         ],
         [
-          { "ipa": "p͈", "example": "빵 ppang (bread)", "highlighted": "[pp]ang", "needsSchwa": true, "description": "fortis bilabial stop" },
-          { "ipa": "t͈", "example": "따다 ttada (pick)", "highlighted": "[tt]ada", "needsSchwa": true, "description": "fortis alveolar stop" },
+          { "ipa": "p͈", "example": "빵 ppang (bread)", "highlighted": "[pp]ang", "description": "fortis bilabial stop" },
+          { "ipa": "t͈", "example": "따다 ttada (pick)", "highlighted": "[tt]ada", "description": "fortis alveolar stop" },
           { "ipa": "s͈", "example": "싸다 ssada (cheap)", "highlighted": "[ss]ada", "description": "fortis alveolar fricative" },
-          { "ipa": "t͈ɕ", "example": "짜다 jjada (salty)", "highlighted": "[jj]ada", "needsSchwa": true, "description": "fortis alveolopalatal affricate" },
-          { "ipa": "k͈", "example": "까다 kkada (peel)", "highlighted": "[kk]ada", "needsSchwa": true, "description": "fortis velar stop" },
+          { "ipa": "t͈ɕ", "example": "짜다 jjada (salty)", "highlighted": "[jj]ada", "description": "fortis alveolopalatal affricate" },
+          { "ipa": "k͈", "example": "까다 kkada (peel)", "highlighted": "[kk]ada", "description": "fortis velar stop" },
           null
         ]
       ]

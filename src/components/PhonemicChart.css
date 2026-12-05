@@ -124,12 +124,15 @@
   white-space: nowrap;
 }
 
-.pc-schwa {
+.pc-frame {
   font-size: 16px;
   align-self: flex-end;
   margin-bottom: 14px;
+  color: #51739a;
   transition: opacity 0.15s;
+  white-space: nowrap;
 }
+.pc-frame--before { margin-right: 1px; }
 
 .pc-word {
   height: var(--pc-word-h);

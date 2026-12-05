@@ -3,7 +3,8 @@
 // Each cell carries the exact audio filenames the app will request (from src/audioIds.js),
 // so the admin never has to work them out itself.
 import { LANGUAGE_DATA } from './src/languages.js'
-import { phonemeId, wordId, wordText } from './src/audioIds.js'
+import { phonemeAudioId, wordId, wordText } from './src/audioIds.js'
+import { soundFrame, frameVariant, SCHWA } from './src/schwa.js'
 import fs from 'fs'
 
 function flattenCells(section) {
@@ -21,6 +22,7 @@ const out = {}
 
 for (const [langCode, lang] of Object.entries(LANGUAGE_DATA)) {
   const wordIds = new Map()
+  const pidFrame = new Map() // same filename must mean the same recording
 
   out[langCode] = {
     name: lang.name,
@@ -31,7 +33,12 @@ for (const [langCode, lang] of Object.entries(LANGUAGE_DATA)) {
       subtitle: s.subtitle ?? '',
       category: s.category ?? 'phoneme',
       cells: flattenCells(s).map(c => {
-        const pid = phonemeId(c.ipa)
+        const frame = soundFrame(c, s)
+        const pid = phonemeAudioId(c.ipa, frameVariant(c))
+        const fk = JSON.stringify(frame)
+        if (pidFrame.has(pid) && pidFrame.get(pid) !== fk)
+          problems.push(`${langCode}: ${pid} would need two recordings (frames ${pidFrame.get(pid)} and ${fk})`)
+        pidFrame.set(pid, fk)
         if (idToIpa.has(pid) && idToIpa.get(pid) !== c.ipa)
           problems.push(`phoneme id "${pid}" used for both ${idToIpa.get(pid)} and ${c.ipa}`)
         idToIpa.set(pid, c.ipa)
@@ -50,7 +57,9 @@ for (const [langCode, lang] of Object.entries(LANGUAGE_DATA)) {
           example:     c.example ?? '',
           word:        c.example && !isTone ? wordText(c.example) : '',
           highlighted: c.highlighted ?? '',
-          needsSchwa:  c.needsSchwa ?? false,
+          // sounds said around this one when recording, e.g. { before: '', after: 'ə' }
+          frame,
+          needsSchwa:  frame.after === SCHWA && !frame.before,
           // filenames without the "-{voice}.mp3" suffix
           phonemeFile: `${langCode}-phoneme-${pid}`,
           wordFile:    wid ? `${langCode}-word-${wid}` : '',

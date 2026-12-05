@@ -1,6 +1,7 @@
 import React, { useMemo, useState, useRef, useCallback } from 'react'
 import PhonemeCell from './PhonemeCell.jsx'
 import ChartInfo from './ChartInfo.jsx'
+import { soundFrame, frameVariant } from '../schwa.js'
 import { flagUrl } from '../flags.js'
 import '@fontsource/noto-sans/400.css'
 import '@fontsource/noto-sans/600.css'
@@ -102,6 +103,8 @@ export default function PhonemicChart({ language, langData, voice, play, playing
       key: `${it.si}-${ri}-${ci}`,
       cell,
       subtype: cellSubtype(it.s, ri),
+      frame: soundFrame(cell, it.s),
+      variant: frameVariant(cell),
       r: it.row + ri,
       c: it.col + ci,
     }).filter(Boolean))
@@ -131,7 +134,7 @@ export default function PhonemicChart({ language, langData, voice, play, playing
     if (!cur) { focusEntry(entries[0]); return }
 
     // Press the cell's own buttons so keys give the same feedback as clicks
-    // (schwa flash, word highlight)
+    // (frame flash, word highlight)
     if (e.key === 'Enter') {
       cellRefs.current[cur.key]?.querySelector('.pc-sym')?.click()
       return
@@ -198,7 +201,7 @@ export default function PhonemicChart({ language, langData, voice, play, playing
             </div>
           ))}
 
-          {entries.map(({ key, cell, subtype, r, c }) => (
+          {entries.map(({ key, cell, subtype, frame, variant, r, c }) => (
             <PhonemeCell
               key={key}
               ref={el => { cellRefs.current[key] = el }}
@@ -207,7 +210,8 @@ export default function PhonemicChart({ language, langData, voice, play, playing
               example={cell.example}
               highlighted={cell.highlighted}
               description={cell.description}
-              needsSchwa={cell.needsSchwa}
+              frame={frame}
+              audioVariant={variant}
               subtype={subtype}
               colour={colourOf(subtype)}
               language={language}

@@ -82,6 +82,8 @@ All language definitions live in `src/languages.js`. Charts are styled after the
 
 **About this chart (ⓘ).** Each chart has an "About this chart" button that explains the decisions behind it, so the "yeah but…" questions are answered up front. Language-specific notes live in `languages.js` as `notes: [{ topic, text }]` (accent/variety, romanisation, symbol choices, what is deliberately not shown); the rules shared by all charts are in `src/components/ChartInfo.jsx`. **When you change a language's symbols or layout, update its notes too.** Add `?info` to a chart URL to open the notes directly.
 
+**Sound frames (schwa etc.).** `src/schwa.js` decides what is said around each sound when it's recorded, and the chart flashes it when the sound plays. Rules, first match wins: a `"frame": [before, after]` on the cell, then on its section; `"needsSchwa": true/false` on the cell; nothing for vowels, diphthongs and tones; nothing for sibilants (s z ʃ ʒ ɕ ʑ ʂ ʐ in any form); schwa *before* ŋ ("uh-ng"); schwa *after* every other consonant ("p-uh"). Geminate sections carry `"frame": ["a", "a"]` (a-pp-a); the Japanese moraic ん cells carry their own frames (a-n-pa, a-n-ta, a-n-ga, a-n). A cell with its own frame is a separate recording from the plain sound, so its filename gets the frame added (`m_in_a_pa`); the build fails if one filename would need two different recordings. `phonemes.json` carries each cell's `frame`, and the admin's voice-actor script spells it out ("say it as: a-pp-a").
+
 **Romanisation** (examples are `"<native script> <romanisation>"`, and `highlighted` marks letters in the romanisation): Mandarin Hanyu Pinyin, Japanese Hepburn (macrons; long i as ii), Korean Revised Romanization, Russian BGN/PCGN, Arabic ALA-LC, Hindi ISO 15919.
 
 **Symbol conventions:** outside English, diphthongs use j/w (and ɥ) for the glide: `aj ja aw wa`. English variants keep the dictionary conventions for their variety (RP: Cambridge/Oxford, e and r; GA: ɛ ɝ ɚ ɹ; Australian: Cox & Palethorpe ʉː ɐː ɑe æɔ əʉ).
@@ -151,6 +153,7 @@ Managed from RaterSystemNew at `/admin/pronunciation`:
 
 ## Recent changes
 
+- **Schwa rule, voice switch, coming-soon (2026-12-05)**: sound frames (`src/schwa.js`): schwa after consonants, none for sibilants, uh-ng for ŋ, a-pp-a for geminates, a-n-pa etc. for Japanese ん; replaces 136 inconsistent per-cell flags; voice switch only shows when both voices are uploaded; Compare page and home page respect the admin Active / Coming soon toggles; flag images on the home page; Enter/Space match clicks.
 - **Inventory audit + ⓘ notes (2026-11-28)**: every language checked against standard descriptions. Fixed wrong keywords (e.g. Mandarin 翁 is ueng, Japanese z/dz were swapped, Hindi पानी has dental n) and added missing sounds (Mandarin uo/ueng, Korean j-diphthongs, Italian ʃ, Russian ɐ, GA ɚ/ɑɚ, Portuguese ɔj/uj/ũj̃, Spanish jo/wa, Hindi ɽʱ). Korean uses the 7-vowel Seoul system; Australian uses Cox & Palethorpe; Hindi uses tʃ/dʒ and ɪ/ʊ; Mandarin finals shown as the 四呼 table; standard romanisation everywhere; one j/w glide notation. Added the "About this chart" notes panel.
 - **Principled layouts for all languages (2026-11-28)**: Spanish, French, Italian, Turkish, Russian, Japanese, Arabic, Hindi and Korean rebuilt under the layout principle (no phonemes added or removed). Mandarin initials reordered by place; Mandarin finals still awaiting a decision. Long keywords shrink or wrap to two lines instead of being cut off. Old S3 workflow scripts deleted. GA *nurse* is now `ɝ`.
 - **Vowel layout + audio naming (2026-11-28)**: all English variants use the Underhill layout (3 rows); RP *dress* is now `e` (GA keeps `ɛ`, Australian already `e`); Portuguese oral vowels collapsed to 3 rows; layout principle documented above. New collision-free audio naming (`src/audioIds.js`) replaces `ipaMap.js`, which had clashes (e/ɛ, o/ɔ) and disagreed with the admin; filenames are now written into `phonemes.json`. Turkish examples cleaned of `[translate:…]` wrappers.
@@ -159,4 +162,4 @@ Managed from RaterSystemNew at `/admin/pronunciation`:
 
 ## Last updated
 
-2026-11-28 (Storyline restyle)
+2026-12-05 (schwa rule)

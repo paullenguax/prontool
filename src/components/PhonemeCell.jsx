@@ -17,13 +17,15 @@ function parseExample(highlighted, example) {
 }
 
 const PhonemeCell = forwardRef(function PhonemeCell({
-  ipa, example, highlighted, description, needsSchwa,
+  ipa, example, highlighted, description, frame = { before: '', after: '' }, audioVariant = '',
   language, voice, play, playing, subtype = 'oral', colour = subtype, compact = false,
   isFocused, onFocus, style,
 }, ref) {
   const isPlaying = playing?.lang === language && playing?.id === ipa && playing?.type === 'phoneme'
+    && (playing?.variant || '') === audioVariant
   const isWordPlaying = playing?.lang === language && playing?.id === example && playing?.type === 'word'
-  const [showSchwa, setShowSchwa] = useState(false)
+  const [showFrame, setShowFrame] = useState(false)
+  const hasFrame = !!(frame.before || frame.after)
   const [wordActive, setWordActive] = useState(false)
   const [tooltip, setTooltip] = useState(false)
 
@@ -37,12 +39,12 @@ const PhonemeCell = forwardRef(function PhonemeCell({
   const sizeCls = wordLen > 16 ? ' pc-word--xlong' : wordLen > 14 ? ' pc-word--long' : ''
 
   const handlePhoneme = useCallback(() => {
-    play(language, 'phoneme', ipa, voice)
-    if (needsSchwa) {
-      setShowSchwa(true)
-      setTimeout(() => setShowSchwa(false), 800)
+    play(language, 'phoneme', ipa, voice, audioVariant)
+    if (hasFrame) {
+      setShowFrame(true)
+      setTimeout(() => setShowFrame(false), 900)
     }
-  }, [play, language, ipa, voice, needsSchwa])
+  }, [play, language, ipa, voice, audioVariant, hasFrame])
 
   const handleWord = useCallback(() => {
     play(language, 'word', example, voice)
@@ -78,9 +80,13 @@ const PhonemeCell = forwardRef(function PhonemeCell({
       )}
 
       <button className="pc-sym" onClick={handlePhoneme} tabIndex={-1} aria-label={`Play ${ipa}`}>
+        {/* The frame (e.g. the "uh" after p) flashes when the sound plays */}
+        {frame.before && (
+          <span className="pc-frame pc-frame--before" style={{ opacity: showFrame ? 1 : 0 }}>{frame.before}</span>
+        )}
         <span className="pc-sym-text">{ipa}</span>
-        {needsSchwa && (
-          <span className="pc-schwa" style={{ opacity: showSchwa ? 1 : 0 }}>ə</span>
+        {frame.after && (
+          <span className="pc-frame" style={{ opacity: showFrame ? 1 : 0 }}>{frame.after}</span>
         )}
       </button>
 

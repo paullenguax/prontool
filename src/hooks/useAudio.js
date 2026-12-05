@@ -1,7 +1,7 @@
 import { useRef, useState, useEffect, useCallback } from 'react'
 import { ref, getDownloadURL } from 'firebase/storage'
 import { storage } from '../firebase.js'
-import { phonemeId, wordId, audioPath } from '../audioIds.js'
+import { phonemeId, phonemeAudioId, wordId, audioPath } from '../audioIds.js'
 
 export function useAudio() {
   const ctxRef = useRef(null)
@@ -31,12 +31,13 @@ export function useAudio() {
     }
   }, [])
 
-  const play = useCallback(async (lang, type, id, voice = 'female') => {
+  // variant: a sound recorded in its own frame (see frameVariant in schwa.js)
+  const play = useCallback(async (lang, type, id, voice = 'female', variant = '') => {
     const ctx = ctxRef.current
     if (!ctx) return
     if (ctx.state === 'suspended') await ctx.resume()
-    const path = audioPath(lang, type, type === 'word' ? wordId(id) : phonemeId(id), voice)
-    setPlaying({ lang, id, type })
+    const path = audioPath(lang, type, type === 'word' ? wordId(id) : phonemeAudioId(id, variant), voice)
+    setPlaying({ lang, id, type, variant })
     const buffer = await fetchBuffer(path)
     if (!buffer) { setPlaying(null); return }
     const src = ctx.createBufferSource()

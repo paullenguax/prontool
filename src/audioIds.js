@@ -91,6 +91,13 @@ export function audioPath(lang, type, id, voice) {
   return `phoneme-audio/${lang}-${type}-${id}-${voice}.mp3`
 }
 
+/** A sound recorded in its own frame (e.g. Japanese ん as a-n-pa) gets the
+ *  frame in its filename, so it can't collide with the plain sound:
+ *  ("m", "a_pa") → "m_in_a_pa". */
+export function phonemeAudioId(ipa, variant = '') {
+  return phonemeId(ipa) + (variant ? `_in_${variant}` : '')
+}
+
 export function phonemeFile(lang, ipa, voice) {
   return `${lang}-phoneme-${phonemeId(ipa)}-${voice}.mp3`
 }
