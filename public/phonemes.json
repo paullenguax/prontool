@@ -3796,6 +3796,7 @@
               "before": "",
               "after": ""
             },
+            "say": "и",
             "needsSchwa": false,
             "phonemeFile": "russian-phoneme-i",
             "wordFile": "russian-word-mir"
@@ -3809,6 +3810,7 @@
               "before": "",
               "after": ""
             },
+            "say": "ы",
             "needsSchwa": false,
             "phonemeFile": "russian-phoneme-bari",
             "wordFile": "russian-word-my"
@@ -3822,6 +3824,7 @@
               "before": "",
               "after": ""
             },
+            "say": "у",
             "needsSchwa": false,
             "phonemeFile": "russian-phoneme-u",
             "wordFile": "russian-word-um"
@@ -3835,6 +3838,7 @@
               "before": "",
               "after": ""
             },
+            "say": "э",
             "needsSchwa": false,
             "phonemeFile": "russian-phoneme-e",
             "wordFile": "russian-word-eto"
@@ -3848,6 +3852,7 @@
               "before": "",
               "after": ""
             },
+            "say": "о",
             "needsSchwa": false,
             "phonemeFile": "russian-phoneme-o",
             "wordFile": "russian-word-on"
@@ -3861,6 +3866,7 @@
               "before": "",
               "after": ""
             },
+            "say": "а",
             "needsSchwa": false,
             "phonemeFile": "russian-phoneme-a",
             "wordFile": "russian-word-day"
@@ -3874,16 +3880,18 @@
         "cells": [
           {
             "ipa": "ɪ",
-            "example": "пятак pyatak",
-            "word": "pyatak",
-            "highlighted": "p[ya]tak",
+            "example": "река reka",
+            "word": "reka",
+            "highlighted": "r[e]ka",
             "frame": {
               "before": "",
               "after": ""
             },
+            "say": "ɪ",
+            "actorNote": "Weak, unstressed vowel, exactly as it sounds in the word. The first vowel of река: short and close to и, not a full е.",
             "needsSchwa": false,
             "phonemeFile": "russian-phoneme-capi",
-            "wordFile": "russian-word-pyatak"
+            "wordFile": "russian-word-reka"
           },
           {
             "ipa": "ʊ",
@@ -3894,6 +3902,8 @@
               "before": "",
               "after": ""
             },
+            "say": "ʊ",
+            "actorNote": "Weak, unstressed vowel, exactly as it sounds in the word. The first vowel of бумага: a short, relaxed у.",
             "needsSchwa": false,
             "phonemeFile": "russian-phoneme-upsilon",
             "wordFile": "russian-word-bumaga"
@@ -3907,6 +3917,8 @@
               "before": "",
               "after": ""
             },
+            "say": "ə",
+            "actorNote": "Weak, unstressed vowel, exactly as it sounds in the word. The FIRST vowel of молоко: very short \"uh\", not a full о.",
             "needsSchwa": false,
             "phonemeFile": "russian-phoneme-schwa",
             "wordFile": "russian-word-moloko"
@@ -3920,6 +3932,8 @@
               "before": "",
               "after": ""
             },
+            "say": "ɐ",
+            "actorNote": "Weak, unstressed vowel, exactly as it sounds in the word. The first vowel of вода: close to а, not a full о.",
             "needsSchwa": false,
             "phonemeFile": "russian-phoneme-turna",
             "wordFile": "russian-word-voda"
@@ -3940,6 +3954,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "п",
+            "actorNote": "HARD п, as in пар.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-p",
             "wordFile": "russian-word-par"
@@ -3953,6 +3969,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "пь",
+            "actorNote": "SOFT пь, as in пять. It must sound clearly different from hard п.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-p_pal",
             "wordFile": "russian-word-pyat"
@@ -3966,6 +3984,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "т",
+            "actorNote": "HARD т, as in там.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-t",
             "wordFile": "russian-word-tam"
@@ -3979,6 +3999,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "ть",
+            "actorNote": "SOFT ть, as in тень. It must sound clearly different from hard т.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-t_pal",
             "wordFile": "russian-word-ten"
@@ -3992,6 +4014,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "к",
+            "actorNote": "HARD к, as in кот.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-k",
             "wordFile": "russian-word-kot"
@@ -4005,6 +4029,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "кь",
+            "actorNote": "SOFT кь, as in кит. It must sound clearly different from hard к.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-k_pal",
             "wordFile": "russian-word-kit"
@@ -4018,6 +4044,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "б",
+            "actorNote": "HARD б, as in был.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-b",
             "wordFile": "russian-word-byl"
@@ -4031,6 +4059,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "бь",
+            "actorNote": "SOFT бь, as in бить. It must sound clearly different from hard б.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-b_pal",
             "wordFile": "russian-word-bit"
@@ -4044,6 +4074,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "д",
+            "actorNote": "HARD д, as in дом.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-d",
             "wordFile": "russian-word-dom"
@@ -4057,6 +4089,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "дь",
+            "actorNote": "SOFT дь, as in день. It must sound clearly different from hard д.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-d_pal",
             "wordFile": "russian-word-den"
@@ -4070,6 +4104,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "г",
+            "actorNote": "HARD г, as in год.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-g",
             "wordFile": "russian-word-god"
@@ -4083,6 +4119,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "гь",
+            "actorNote": "SOFT гь, as in гид. It must sound clearly different from hard г.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-g_pal",
             "wordFile": "russian-word-gid"
@@ -4103,6 +4141,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "ф",
+            "actorNote": "HARD ф, as in факт.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-f",
             "wordFile": "russian-word-fakt"
@@ -4116,6 +4156,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "фь",
+            "actorNote": "SOFT фь, as in фильм. It must sound clearly different from hard ф.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-f_pal",
             "wordFile": "russian-word-film"
@@ -4129,6 +4171,8 @@
               "before": "",
               "after": ""
             },
+            "say": "с",
+            "actorNote": "HARD с, as in сон.",
             "needsSchwa": false,
             "phonemeFile": "russian-phoneme-s",
             "wordFile": "russian-word-son"
@@ -4142,6 +4186,8 @@
               "before": "",
               "after": ""
             },
+            "say": "сь",
+            "actorNote": "SOFT сь, as in сюда. It must sound clearly different from hard с.",
             "needsSchwa": false,
             "phonemeFile": "russian-phoneme-s_pal",
             "wordFile": "russian-word-syuda"
@@ -4155,6 +4201,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "х",
+            "actorNote": "HARD х, as in хор.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-x",
             "wordFile": "russian-word-khor"
@@ -4168,6 +4216,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "хь",
+            "actorNote": "SOFT хь, as in химия. It must sound clearly different from hard х.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-x_pal",
             "wordFile": "russian-word-khimiya"
@@ -4181,6 +4231,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "в",
+            "actorNote": "HARD в, as in вода.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-v",
             "wordFile": "russian-word-voda"
@@ -4194,6 +4246,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "вь",
+            "actorNote": "SOFT вь, as in вить. It must sound clearly different from hard в.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-v_pal",
             "wordFile": "russian-word-vit"
@@ -4207,6 +4261,8 @@
               "before": "",
               "after": ""
             },
+            "say": "з",
+            "actorNote": "HARD з, as in зона.",
             "needsSchwa": false,
             "phonemeFile": "russian-phoneme-z",
             "wordFile": "russian-word-zona"
@@ -4220,6 +4276,8 @@
               "before": "",
               "after": ""
             },
+            "say": "зь",
+            "actorNote": "SOFT зь, as in зима. It must sound clearly different from hard з.",
             "needsSchwa": false,
             "phonemeFile": "russian-phoneme-z_pal",
             "wordFile": "russian-word-zima"
@@ -4240,6 +4298,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "ц",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-ts",
             "wordFile": "russian-word-tsep"
@@ -4253,6 +4312,7 @@
               "before": "",
               "after": ""
             },
+            "say": "ш",
             "needsSchwa": false,
             "phonemeFile": "russian-phoneme-sretro",
             "wordFile": "russian-word-shum"
@@ -4266,6 +4326,7 @@
               "before": "",
               "after": ""
             },
+            "say": "щ",
             "needsSchwa": false,
             "phonemeFile": "russian-phoneme-ccurl_long",
             "wordFile": "russian-word-shchi"
@@ -4279,6 +4340,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "ч",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-t_ccurl",
             "wordFile": "russian-word-chas"
@@ -4292,6 +4354,7 @@
               "before": "",
               "after": ""
             },
+            "say": "ж",
             "needsSchwa": false,
             "phonemeFile": "russian-phoneme-zretro",
             "wordFile": "russian-word-zhar"
@@ -4312,6 +4375,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "м",
+            "actorNote": "HARD м, as in мама.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-m",
             "wordFile": "russian-word-mama"
@@ -4325,6 +4390,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "мь",
+            "actorNote": "SOFT мь, as in мясо. It must sound clearly different from hard м.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-m_pal",
             "wordFile": "russian-word-myaso"
@@ -4338,6 +4405,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "н",
+            "actorNote": "HARD н, as in нос.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-n",
             "wordFile": "russian-word-nos"
@@ -4351,6 +4420,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "нь",
+            "actorNote": "SOFT нь, as in няня. It must sound clearly different from hard н.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-n_pal",
             "wordFile": "russian-word-nyanya"
@@ -4364,6 +4435,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "л",
+            "actorNote": "HARD л, as in лук.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-darkl",
             "wordFile": "russian-word-luk"
@@ -4377,6 +4450,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "ль",
+            "actorNote": "SOFT ль, as in лить. It must sound clearly different from hard л.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-l_pal",
             "wordFile": "russian-word-lit"
@@ -4390,6 +4465,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "р",
+            "actorNote": "HARD р, as in рот.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-r",
             "wordFile": "russian-word-rot"
@@ -4403,22 +4480,25 @@
               "before": "",
               "after": "ə"
             },
+            "say": "рь",
+            "actorNote": "SOFT рь, as in ряд. It must sound clearly different from hard р.",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-r_pal",
             "wordFile": "russian-word-ryad"
           },
           {
             "ipa": "j",
-            "example": "май may",
-            "word": "may",
-            "highlighted": "ma[y]",
+            "example": "йод yod",
+            "word": "yod",
+            "highlighted": "[y]od",
             "frame": {
               "before": "",
               "after": "ə"
             },
+            "say": "й",
             "needsSchwa": true,
             "phonemeFile": "russian-phoneme-j",
-            "wordFile": "russian-word-may"
+            "wordFile": "russian-word-yod"
           }
         ]
       }
@@ -4436,16 +4516,16 @@
         "cells": [
           {
             "ipa": "i",
-            "example": "mil",
-            "word": "mil",
-            "highlighted": "m[i]l",
+            "example": "vi",
+            "word": "vi",
+            "highlighted": "v[i]",
             "frame": {
               "before": "",
               "after": ""
             },
             "needsSchwa": false,
             "phonemeFile": "portuguese-phoneme-i",
-            "wordFile": "portuguese-word-mil"
+            "wordFile": "portuguese-word-vi"
           },
           {
             "ipa": "u",
@@ -4536,7 +4616,7 @@
             "ipa": "ĩ",
             "example": "fim",
             "word": "fim",
-            "highlighted": "f[i]m",
+            "highlighted": "f[im]",
             "frame": {
               "before": "",
               "after": ""
@@ -4549,7 +4629,7 @@
             "ipa": "ũ",
             "example": "um",
             "word": "um",
-            "highlighted": "[u]m",
+            "highlighted": "[um]",
             "frame": {
               "before": "",
               "after": ""
@@ -4562,11 +4642,13 @@
             "ipa": "ẽ",
             "example": "tempo",
             "word": "tempo",
-            "highlighted": "t[e]mpo",
+            "highlighted": "t[em]po",
             "frame": {
               "before": "",
               "after": ""
             },
+            "say": "ẽ",
+            "actorNote": "One steady nasal vowel, as in tempo. No glide at the end (not the ending of bem).",
             "needsSchwa": false,
             "phonemeFile": "portuguese-phoneme-e_nas",
             "wordFile": "portuguese-word-tempo"
@@ -4575,7 +4657,7 @@
             "ipa": "õ",
             "example": "onda",
             "word": "onda",
-            "highlighted": "[o]nda",
+            "highlighted": "[on]da",
             "frame": {
               "before": "",
               "after": ""
@@ -4634,7 +4716,7 @@
             "ipa": "ɛj",
             "example": "papéis",
             "word": "papéis",
-            "highlighted": "pap[éis]",
+            "highlighted": "pap[éi]s",
             "frame": {
               "before": "",
               "after": ""
@@ -4755,6 +4837,20 @@
             "wordFile": "portuguese-word-muito"
           },
           {
+            "ipa": "ẽj̃",
+            "example": "bem",
+            "word": "bem",
+            "highlighted": "b[em]",
+            "frame": {
+              "before": "",
+              "after": ""
+            },
+            "actorNote": "As in bem: the vowel glides towards a nasal i at the end.",
+            "needsSchwa": false,
+            "phonemeFile": "portuguese-phoneme-e_nas_j_nas",
+            "wordFile": "portuguese-word-bem"
+          },
+          {
             "ipa": "õj̃",
             "example": "põe",
             "word": "põe",
@@ -4814,45 +4910,6 @@
             "wordFile": "portuguese-word-pa_nas_o"
           },
           {
-            "ipa": "t",
-            "example": "tudo",
-            "word": "tudo",
-            "highlighted": "[t]udo",
-            "frame": {
-              "before": "",
-              "after": "ə"
-            },
-            "needsSchwa": true,
-            "phonemeFile": "portuguese-phoneme-t",
-            "wordFile": "portuguese-word-tudo"
-          },
-          {
-            "ipa": "k",
-            "example": "casa",
-            "word": "casa",
-            "highlighted": "[c]asa",
-            "frame": {
-              "before": "",
-              "after": "ə"
-            },
-            "needsSchwa": true,
-            "phonemeFile": "portuguese-phoneme-k",
-            "wordFile": "portuguese-word-casa"
-          },
-          {
-            "ipa": "tʃ",
-            "example": "tia",
-            "word": "tia",
-            "highlighted": "[t]ia",
-            "frame": {
-              "before": "",
-              "after": "ə"
-            },
-            "needsSchwa": true,
-            "phonemeFile": "portuguese-phoneme-t_esh",
-            "wordFile": "portuguese-word-tia"
-          },
-          {
             "ipa": "f",
             "example": "fazer",
             "word": "fazer",
@@ -4864,6 +4921,19 @@
             "needsSchwa": true,
             "phonemeFile": "portuguese-phoneme-f",
             "wordFile": "portuguese-word-fazer"
+          },
+          {
+            "ipa": "t",
+            "example": "tudo",
+            "word": "tudo",
+            "highlighted": "[t]udo",
+            "frame": {
+              "before": "",
+              "after": "ə"
+            },
+            "needsSchwa": true,
+            "phonemeFile": "portuguese-phoneme-t",
+            "wordFile": "portuguese-word-tudo"
           },
           {
             "ipa": "s",
@@ -4892,6 +4962,32 @@
             "wordFile": "portuguese-word-cha_2"
           },
           {
+            "ipa": "tʃ",
+            "example": "tia",
+            "word": "tia",
+            "highlighted": "[t]ia",
+            "frame": {
+              "before": "",
+              "after": "ə"
+            },
+            "needsSchwa": true,
+            "phonemeFile": "portuguese-phoneme-t_esh",
+            "wordFile": "portuguese-word-tia"
+          },
+          {
+            "ipa": "k",
+            "example": "casa",
+            "word": "casa",
+            "highlighted": "[c]asa",
+            "frame": {
+              "before": "",
+              "after": "ə"
+            },
+            "needsSchwa": true,
+            "phonemeFile": "portuguese-phoneme-k",
+            "wordFile": "portuguese-word-casa"
+          },
+          {
             "ipa": "b",
             "example": "bom",
             "word": "bom",
@@ -4905,45 +5001,6 @@
             "wordFile": "portuguese-word-bom"
           },
           {
-            "ipa": "d",
-            "example": "dado",
-            "word": "dado",
-            "highlighted": "[d]ado",
-            "frame": {
-              "before": "",
-              "after": "ə"
-            },
-            "needsSchwa": true,
-            "phonemeFile": "portuguese-phoneme-d",
-            "wordFile": "portuguese-word-dado"
-          },
-          {
-            "ipa": "g",
-            "example": "gato",
-            "word": "gato",
-            "highlighted": "[g]ato",
-            "frame": {
-              "before": "",
-              "after": "ə"
-            },
-            "needsSchwa": true,
-            "phonemeFile": "portuguese-phoneme-g",
-            "wordFile": "portuguese-word-gato"
-          },
-          {
-            "ipa": "dʒ",
-            "example": "dia",
-            "word": "dia",
-            "highlighted": "[d]ia",
-            "frame": {
-              "before": "",
-              "after": "ə"
-            },
-            "needsSchwa": true,
-            "phonemeFile": "portuguese-phoneme-d_ezh",
-            "wordFile": "portuguese-word-dia"
-          },
-          {
             "ipa": "v",
             "example": "voz",
             "word": "voz",
@@ -4955,6 +5012,19 @@
             "needsSchwa": true,
             "phonemeFile": "portuguese-phoneme-v",
             "wordFile": "portuguese-word-voz"
+          },
+          {
+            "ipa": "d",
+            "example": "dado",
+            "word": "dado",
+            "highlighted": "[d]ado",
+            "frame": {
+              "before": "",
+              "after": "ə"
+            },
+            "needsSchwa": true,
+            "phonemeFile": "portuguese-phoneme-d",
+            "wordFile": "portuguese-word-dado"
           },
           {
             "ipa": "z",
@@ -4981,6 +5051,32 @@
             "needsSchwa": false,
             "phonemeFile": "portuguese-phoneme-ezh",
             "wordFile": "portuguese-word-ja_2"
+          },
+          {
+            "ipa": "dʒ",
+            "example": "dia",
+            "word": "dia",
+            "highlighted": "[d]ia",
+            "frame": {
+              "before": "",
+              "after": "ə"
+            },
+            "needsSchwa": true,
+            "phonemeFile": "portuguese-phoneme-d_ezh",
+            "wordFile": "portuguese-word-dia"
+          },
+          {
+            "ipa": "g",
+            "example": "gato",
+            "word": "gato",
+            "highlighted": "[g]ato",
+            "frame": {
+              "before": "",
+              "after": "ə"
+            },
+            "needsSchwa": true,
+            "phonemeFile": "portuguese-phoneme-g",
+            "wordFile": "portuguese-word-gato"
           },
           {
             "ipa": "m",
@@ -5075,29 +5171,33 @@
           },
           {
             "ipa": "w",
-            "example": "mau",
-            "word": "mau",
-            "highlighted": "ma[u]",
+            "example": "água",
+            "word": "água",
+            "highlighted": "ág[u]a",
             "frame": {
               "before": "",
               "after": "ə"
             },
+            "say": "w",
+            "actorNote": "A quick glide, as in the last syllable of água, not a full u.",
             "needsSchwa": true,
             "phonemeFile": "portuguese-phoneme-w",
-            "wordFile": "portuguese-word-mau"
+            "wordFile": "portuguese-word-a_2_gua"
           },
           {
             "ipa": "j",
-            "example": "iate",
-            "word": "iate",
-            "highlighted": "[i]ate",
+            "example": "praia",
+            "word": "praia",
+            "highlighted": "pra[i]a",
             "frame": {
               "before": "",
               "after": "ə"
             },
+            "say": "y",
+            "actorNote": "A quick glide, as in the last syllable of praia, not a full i.",
             "needsSchwa": true,
             "phonemeFile": "portuguese-phoneme-j",
-            "wordFile": "portuguese-word-iate"
+            "wordFile": "portuguese-word-praia"
           }
         ]
       }
@@ -7001,22 +7101,24 @@
               "before": "",
               "after": ""
             },
+            "say": "ई",
             "needsSchwa": false,
             "phonemeFile": "hindi-phoneme-i_long",
             "wordFile": "hindi-word-i_1_s_2_var"
           },
           {
             "ipa": "ɪ",
-            "example": "इति iti",
-            "word": "iti",
-            "highlighted": "[i]ti",
+            "example": "इमली imlī",
+            "word": "imlī",
+            "highlighted": "[i]mlī",
             "frame": {
               "before": "",
               "after": ""
             },
+            "say": "इ",
             "needsSchwa": false,
             "phonemeFile": "hindi-phoneme-capi",
-            "wordFile": "hindi-word-iti"
+            "wordFile": "hindi-word-imli_1"
           },
           {
             "ipa": "ʊ",
@@ -7027,6 +7129,7 @@
               "before": "",
               "after": ""
             },
+            "say": "उ",
             "needsSchwa": false,
             "phonemeFile": "hindi-phoneme-upsilon",
             "wordFile": "hindi-word-ut_u0323_ha_1"
@@ -7040,6 +7143,7 @@
               "before": "",
               "after": ""
             },
+            "say": "ऊ",
             "needsSchwa": false,
             "phonemeFile": "hindi-phoneme-u_long",
             "wordFile": "hindi-word-u_1_par"
@@ -7053,6 +7157,7 @@
               "before": "",
               "after": ""
             },
+            "say": "ए",
             "needsSchwa": false,
             "phonemeFile": "hindi-phoneme-e_long",
             "wordFile": "hindi-word-ek"
@@ -7066,6 +7171,7 @@
               "before": "",
               "after": ""
             },
+            "say": "ऐ",
             "needsSchwa": false,
             "phonemeFile": "hindi-phoneme-opene_long",
             "wordFile": "hindi-word-ainak"
@@ -7079,6 +7185,7 @@
               "before": "",
               "after": ""
             },
+            "say": "अ",
             "needsSchwa": false,
             "phonemeFile": "hindi-phoneme-schwa",
             "wordFile": "hindi-word-agar"
@@ -7092,6 +7199,7 @@
               "before": "",
               "after": ""
             },
+            "say": "औ",
             "needsSchwa": false,
             "phonemeFile": "hindi-phoneme-openo_long",
             "wordFile": "hindi-word-aurat"
@@ -7105,6 +7213,7 @@
               "before": "",
               "after": ""
             },
+            "say": "ओ",
             "needsSchwa": false,
             "phonemeFile": "hindi-phoneme-o_long",
             "wordFile": "hindi-word-okhli_1"
@@ -7118,6 +7227,7 @@
               "before": "",
               "after": ""
             },
+            "say": "आ",
             "needsSchwa": false,
             "phonemeFile": "hindi-phoneme-a_long",
             "wordFile": "hindi-word-a_1_m"
@@ -7126,7 +7236,7 @@
       },
       {
         "title": "Stops & Nasals (वर्ग)",
-        "subtitle": "Rows: voiceless / aspirated / voiced / breathy voiced / nasal. Columns: lips → back of mouth (the Devanagari varga order)",
+        "subtitle": "Rows: voiceless / aspirated / voiced / breathy voiced / nasal. Columns: lips → back of mouth",
         "category": "consonant",
         "cells": [
           {
@@ -7138,6 +7248,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "प्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-p",
             "wordFile": "hindi-word-pa_1_ni_1"
@@ -7151,6 +7262,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "त्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-t_dent",
             "wordFile": "hindi-word-ta_1_j"
@@ -7164,6 +7276,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "ट्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-tretro",
             "wordFile": "hindi-word-t_u0323_opi_1"
@@ -7177,6 +7290,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "च्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-t_esh",
             "wordFile": "hindi-word-ca_1_y"
@@ -7190,6 +7304,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "क्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-k",
             "wordFile": "hindi-word-ka_1_m"
@@ -7203,6 +7318,8 @@
               "before": "",
               "after": "ə"
             },
+            "say": "फ्",
+            "actorNote": "फ is p with a puff of air, NOT f. Say फल with p-h, not \"fal\".",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-p_asp",
             "wordFile": "hindi-word-phal"
@@ -7216,6 +7333,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "थ्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-t_dent_asp",
             "wordFile": "hindi-word-tha_1_li_1"
@@ -7229,6 +7347,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "ठ्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-tretro_asp",
             "wordFile": "hindi-word-t_u0323_han_u0323_d_u0323_a_1"
@@ -7242,6 +7361,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "छ्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-t_esh_asp",
             "wordFile": "hindi-word-chat"
@@ -7255,6 +7375,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "ख्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-k_asp",
             "wordFile": "hindi-word-kha_1_na_1"
@@ -7268,6 +7389,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "ब्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-b",
             "wordFile": "hindi-word-bas"
@@ -7281,6 +7403,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "द्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-d_dent",
             "wordFile": "hindi-word-da_1_l"
@@ -7294,6 +7417,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "ड्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-dretro",
             "wordFile": "hindi-word-d_u0323_a_1_l"
@@ -7307,6 +7431,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "ज्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-d_ezh",
             "wordFile": "hindi-word-jal"
@@ -7320,6 +7445,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "ग्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-g",
             "wordFile": "hindi-word-ga_1_na_1"
@@ -7333,6 +7459,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "भ्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-b_breathy",
             "wordFile": "hindi-word-bha_1_i_1"
@@ -7346,6 +7473,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "ध्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-d_dent_breathy",
             "wordFile": "hindi-word-dhan"
@@ -7359,6 +7487,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "ढ्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-dretro_breathy",
             "wordFile": "hindi-word-d_u0323_hol"
@@ -7372,6 +7501,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "झ्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-d_ezh_breathy",
             "wordFile": "hindi-word-jhi_1_l"
@@ -7385,6 +7515,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "घ्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-g_breathy",
             "wordFile": "hindi-word-ghar"
@@ -7398,6 +7529,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "म्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-m",
             "wordFile": "hindi-word-ma_1_ta_1"
@@ -7411,6 +7543,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "न्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-n",
             "wordFile": "hindi-word-na_1_k"
@@ -7424,6 +7557,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "ण्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-nretro",
             "wordFile": "hindi-word-ka_1_ran_u0323"
@@ -7437,9 +7571,31 @@
               "before": "ə",
               "after": ""
             },
+            "say": "ङ्",
             "needsSchwa": false,
             "phonemeFile": "hindi-phoneme-eng",
             "wordFile": "hindi-word-ran_u0307_g"
+          }
+        ]
+      },
+      {
+        "title": "Nasal",
+        "subtitle": "One example: nearly every Hindi vowel can be nasalised",
+        "category": "vowel",
+        "cells": [
+          {
+            "ipa": "ãː",
+            "example": "हाँ hā̃",
+            "word": "hā̃",
+            "highlighted": "h[ā̃]",
+            "frame": {
+              "before": "",
+              "after": ""
+            },
+            "say": "आँ",
+            "needsSchwa": false,
+            "phonemeFile": "hindi-phoneme-a_nas_long",
+            "wordFile": "hindi-word-ha_1_nas"
           }
         ]
       },
@@ -7449,6 +7605,21 @@
         "category": "consonant",
         "cells": [
           {
+            "ipa": "f",
+            "example": "फ़ोन fon",
+            "word": "fon",
+            "highlighted": "[f]on",
+            "frame": {
+              "before": "",
+              "after": "ə"
+            },
+            "say": "फ़्",
+            "actorNote": "फ़ is a true f, as in फ़ोन; it must sound different from फ.",
+            "needsSchwa": true,
+            "phonemeFile": "hindi-phoneme-f",
+            "wordFile": "hindi-word-fon"
+          },
+          {
             "ipa": "s",
             "example": "साथ sāth",
             "word": "sāth",
@@ -7457,6 +7628,7 @@
               "before": "",
               "after": ""
             },
+            "say": "स्",
             "needsSchwa": false,
             "phonemeFile": "hindi-phoneme-s",
             "wordFile": "hindi-word-sa_1_th"
@@ -7470,22 +7642,52 @@
               "before": "",
               "after": ""
             },
+            "say": "श्",
             "needsSchwa": false,
             "phonemeFile": "hindi-phoneme-esh",
             "wordFile": "hindi-word-s_2_ahar"
           },
           {
-            "ipa": "ʋ",
-            "example": "वह vah",
-            "word": "vah",
-            "highlighted": "[v]ah",
+            "ipa": "z",
+            "example": "ज़मीन zamīn",
+            "word": "zamīn",
+            "highlighted": "[z]amīn",
+            "frame": {
+              "before": "",
+              "after": ""
+            },
+            "say": "ज़्",
+            "needsSchwa": false,
+            "phonemeFile": "hindi-phoneme-z",
+            "wordFile": "hindi-word-zami_1_n"
+          },
+          {
+            "ipa": "ɦ",
+            "example": "हाथ hāth",
+            "word": "hāth",
+            "highlighted": "[h]āth",
             "frame": {
               "before": "",
               "after": "ə"
             },
+            "say": "ह्",
+            "needsSchwa": true,
+            "phonemeFile": "hindi-phoneme-hhook",
+            "wordFile": "hindi-word-ha_1_th"
+          },
+          {
+            "ipa": "ʋ",
+            "example": "वापस vāpas",
+            "word": "vāpas",
+            "highlighted": "[v]āpas",
+            "frame": {
+              "before": "",
+              "after": "ə"
+            },
+            "say": "व्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-vhook",
-            "wordFile": "hindi-word-vah"
+            "wordFile": "hindi-word-va_1_pas"
           },
           {
             "ipa": "l",
@@ -7496,6 +7698,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "ल्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-l",
             "wordFile": "hindi-word-la_1_l"
@@ -7509,6 +7712,7 @@
               "before": "",
               "after": "ə"
             },
+            "say": "र्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-r",
             "wordFile": "hindi-word-ra_1_m"
@@ -7522,48 +7726,38 @@
               "before": "",
               "after": "ə"
             },
+            "say": "ड़्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-rretro",
             "wordFile": "hindi-word-bar_u0323_a_1"
           },
           {
             "ipa": "ɽʱ",
-            "example": "पढ़ना paṛhnā",
-            "word": "paṛhnā",
-            "highlighted": "pa[ṛh]nā",
+            "example": "सीढ़ी sīṛhī",
+            "word": "sīṛhī",
+            "highlighted": "sī[ṛh]ī",
             "frame": {
               "before": "",
               "after": "ə"
             },
+            "say": "ढ़्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-rretro_breathy",
-            "wordFile": "hindi-word-par_u0323_hna_1"
+            "wordFile": "hindi-word-si_1_r_u0323_hi_1"
           },
           {
             "ipa": "j",
-            "example": "यह yah",
-            "word": "yah",
-            "highlighted": "[y]ah",
+            "example": "याद yād",
+            "word": "yād",
+            "highlighted": "[y]ād",
             "frame": {
               "before": "",
               "after": "ə"
             },
+            "say": "य्",
             "needsSchwa": true,
             "phonemeFile": "hindi-phoneme-j",
-            "wordFile": "hindi-word-yah"
-          },
-          {
-            "ipa": "ɦ",
-            "example": "हाथ hāth",
-            "word": "hāth",
-            "highlighted": "[h]āth",
-            "frame": {
-              "before": "",
-              "after": "ə"
-            },
-            "needsSchwa": true,
-            "phonemeFile": "hindi-phoneme-hhook",
-            "wordFile": "hindi-word-ha_1_th"
+            "wordFile": "hindi-word-ya_1_d"
           }
         ]
       }

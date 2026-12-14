@@ -1,0 +1,10 @@
+# Send every /pronunciation/... address to the app. Without this, WordPress
+# answers direct links such as /pronunciation/portuguese (404 or a wrong page).
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /pronunciation/
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /pronunciation/index.html [L]
+</IfModule>

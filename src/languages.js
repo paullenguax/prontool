@@ -738,18 +738,18 @@ export const LANGUAGE_DATA = {
       "subtype": "oral",
       "rows": [
         [
-          { "ipa": "i", "example": "мир mir", "highlighted": "m[i]r", "description": "close front unrounded vowel" },
-          { "ipa": "ɨ", "example": "мы my", "highlighted": "m[y]", "description": "close central unrounded vowel" },
-          { "ipa": "u", "example": "ум um", "highlighted": "[u]m", "description": "close back rounded vowel" }
+          { "ipa": "i", "example": "мир mir", "highlighted": "m[i]r", "description": "close front unrounded vowel", "say": "и" },
+          { "ipa": "ɨ", "example": "мы my", "highlighted": "m[y]", "description": "close central unrounded vowel", "say": "ы" },
+          { "ipa": "u", "example": "ум um", "highlighted": "[u]m", "description": "close back rounded vowel", "say": "у" }
         ],
         [
-          { "ipa": "e", "example": "это eto", "highlighted": "[e]to", "description": "mid front unrounded vowel" },
+          { "ipa": "e", "example": "это eto", "highlighted": "[e]to", "description": "mid front unrounded vowel", "say": "э" },
           null,
-          { "ipa": "o", "example": "он on", "highlighted": "[o]n", "description": "mid back rounded vowel" }
+          { "ipa": "o", "example": "он on", "highlighted": "[o]n", "description": "mid back rounded vowel", "say": "о" }
         ],
         [
           null,
-          { "ipa": "a", "example": "дай day", "highlighted": "d[a]y", "description": "open central unrounded vowel" },
+          { "ipa": "a", "example": "дай day", "highlighted": "d[a]y", "description": "open central unrounded vowel", "say": "а" },
           null
         ]
       ]
@@ -762,18 +762,18 @@ export const LANGUAGE_DATA = {
       "subtype": "oral",
       "rows": [
         [
-          { "ipa": "ɪ", "example": "пятак pyatak", "highlighted": "p[ya]tak", "description": "reduced i (unstressed)" },
+          { "ipa": "ɪ", "example": "река reka", "highlighted": "r[e]ka", "description": "reduced i (unstressed)", "say": "ɪ", "actorNote": "Weak, unstressed vowel, exactly as it sounds in the word. The first vowel of река: short and close to и, not a full е." },
           null,
-          { "ipa": "ʊ", "example": "бумага bumaga", "highlighted": "b[u]maga", "description": "reduced u (unstressed)" }
+          { "ipa": "ʊ", "example": "бумага bumaga", "highlighted": "b[u]maga", "description": "reduced u (unstressed)", "say": "ʊ", "actorNote": "Weak, unstressed vowel, exactly as it sounds in the word. The first vowel of бумага: a short, relaxed у." }
         ],
         [
           null,
-          { "ipa": "ə", "example": "молоко moloko", "highlighted": "m[o]loko", "description": "schwa (unstressed)" },
+          { "ipa": "ə", "example": "молоко moloko", "highlighted": "m[o]loko", "description": "schwa (unstressed)", "say": "ə", "actorNote": "Weak, unstressed vowel, exactly as it sounds in the word. The FIRST vowel of молоко: very short \"uh\", not a full о." },
           null
         ],
         [
           null,
-          { "ipa": "ɐ", "example": "вода voda", "highlighted": "v[o]da", "description": "reduced a/o just before the stress" },
+          { "ipa": "ɐ", "example": "вода voda", "highlighted": "v[o]da", "description": "reduced a/o just before the stress", "say": "ɐ", "actorNote": "Weak, unstressed vowel, exactly as it sounds in the word. The first vowel of вода: close to а, not a full о." },
           null
         ]
       ]
@@ -786,20 +786,20 @@ export const LANGUAGE_DATA = {
       "rowSubtypes": ["unvoiced", "voiced"],
       "rows": [
         [
-          { "ipa": "p", "example": "пар par", "highlighted": "[p]ar", "description": "voiceless bilabial stop (hard)" },
-          { "ipa": "pʲ", "example": "пять pyat'", "highlighted": "[p]yat'", "description": "voiceless bilabial stop (soft)" },
-          { "ipa": "t", "example": "там tam", "highlighted": "[t]am", "description": "voiceless alveolar stop (hard)" },
-          { "ipa": "tʲ", "example": "тень ten'", "highlighted": "[t]en'", "description": "voiceless alveolar stop (soft)" },
-          { "ipa": "k", "example": "кот kot", "highlighted": "[k]ot", "description": "voiceless velar stop (hard)" },
-          { "ipa": "kʲ", "example": "кит kit", "highlighted": "[k]it", "description": "voiceless velar stop (soft)" }
+          { "ipa": "p", "example": "пар par", "highlighted": "[p]ar", "description": "voiceless bilabial stop (hard)", "say": "п", "actorNote": "HARD п, as in пар." },
+          { "ipa": "pʲ", "example": "пять pyat'", "highlighted": "[p]yat'", "description": "voiceless bilabial stop (soft)", "say": "пь", "actorNote": "SOFT пь, as in пять. It must sound clearly different from hard п." },
+          { "ipa": "t", "example": "там tam", "highlighted": "[t]am", "description": "voiceless alveolar stop (hard)", "say": "т", "actorNote": "HARD т, as in там." },
+          { "ipa": "tʲ", "example": "тень ten'", "highlighted": "[t]en'", "description": "voiceless alveolar stop (soft)", "say": "ть", "actorNote": "SOFT ть, as in тень. It must sound clearly different from hard т." },
+          { "ipa": "k", "example": "кот kot", "highlighted": "[k]ot", "description": "voiceless velar stop (hard)", "say": "к", "actorNote": "HARD к, as in кот." },
+          { "ipa": "kʲ", "example": "кит kit", "highlighted": "[k]it", "description": "voiceless velar stop (soft)", "say": "кь", "actorNote": "SOFT кь, as in кит. It must sound clearly different from hard к." }
         ],
         [
-          { "ipa": "b", "example": "был byl", "highlighted": "[b]yl", "description": "voiced bilabial stop (hard)" },
-          { "ipa": "bʲ", "example": "бить bit'", "highlighted": "[b]it'", "description": "voiced bilabial stop (soft)" },
-          { "ipa": "d", "example": "дом dom", "highlighted": "[d]om", "description": "voiced alveolar stop (hard)" },
-          { "ipa": "dʲ", "example": "день den'", "highlighted": "[d]en'", "description": "voiced alveolar stop (soft)" },
-          { "ipa": "g", "example": "год god", "highlighted": "[g]od", "description": "voiced velar stop (hard)" },
-          { "ipa": "gʲ", "example": "гид gid", "highlighted": "[g]id", "description": "voiced velar stop (soft)" }
+          { "ipa": "b", "example": "был byl", "highlighted": "[b]yl", "description": "voiced bilabial stop (hard)", "say": "б", "actorNote": "HARD б, as in был." },
+          { "ipa": "bʲ", "example": "бить bit'", "highlighted": "[b]it'", "description": "voiced bilabial stop (soft)", "say": "бь", "actorNote": "SOFT бь, as in бить. It must sound clearly different from hard б." },
+          { "ipa": "d", "example": "дом dom", "highlighted": "[d]om", "description": "voiced alveolar stop (hard)", "say": "д", "actorNote": "HARD д, as in дом." },
+          { "ipa": "dʲ", "example": "день den'", "highlighted": "[d]en'", "description": "voiced alveolar stop (soft)", "say": "дь", "actorNote": "SOFT дь, as in день. It must sound clearly different from hard д." },
+          { "ipa": "g", "example": "год god", "highlighted": "[g]od", "description": "voiced velar stop (hard)", "say": "г", "actorNote": "HARD г, as in год." },
+          { "ipa": "gʲ", "example": "гид gid", "highlighted": "[g]id", "description": "voiced velar stop (soft)", "say": "гь", "actorNote": "SOFT гь, as in гид. It must sound clearly different from hard г." }
         ]
       ]
     },
@@ -810,18 +810,18 @@ export const LANGUAGE_DATA = {
       "rowSubtypes": ["unvoiced", "voiced"],
       "rows": [
         [
-          { "ipa": "f", "example": "факт fakt", "highlighted": "[f]akt", "description": "voiceless labiodental fricative (hard)" },
-          { "ipa": "fʲ", "example": "фильм fil'm", "highlighted": "[f]il'm", "description": "voiceless labiodental fricative (soft)" },
-          { "ipa": "s", "example": "сон son", "highlighted": "[s]on", "description": "voiceless alveolar fricative (hard)" },
-          { "ipa": "sʲ", "example": "сюда syuda", "highlighted": "[s]yuda", "description": "voiceless alveolar fricative (soft)" },
-          { "ipa": "x", "example": "хор khor", "highlighted": "[kh]or", "description": "voiceless velar fricative (hard)" },
-          { "ipa": "xʲ", "example": "химия khimiya", "highlighted": "[kh]imiya", "description": "voiceless velar fricative (soft)" }
+          { "ipa": "f", "example": "факт fakt", "highlighted": "[f]akt", "description": "voiceless labiodental fricative (hard)", "say": "ф", "actorNote": "HARD ф, as in факт." },
+          { "ipa": "fʲ", "example": "фильм fil'm", "highlighted": "[f]il'm", "description": "voiceless labiodental fricative (soft)", "say": "фь", "actorNote": "SOFT фь, as in фильм. It must sound clearly different from hard ф." },
+          { "ipa": "s", "example": "сон son", "highlighted": "[s]on", "description": "voiceless alveolar fricative (hard)", "say": "с", "actorNote": "HARD с, as in сон." },
+          { "ipa": "sʲ", "example": "сюда syuda", "highlighted": "[s]yuda", "description": "voiceless alveolar fricative (soft)", "say": "сь", "actorNote": "SOFT сь, as in сюда. It must sound clearly different from hard с." },
+          { "ipa": "x", "example": "хор khor", "highlighted": "[kh]or", "description": "voiceless velar fricative (hard)", "say": "х", "actorNote": "HARD х, as in хор." },
+          { "ipa": "xʲ", "example": "химия khimiya", "highlighted": "[kh]imiya", "description": "voiceless velar fricative (soft)", "say": "хь", "actorNote": "SOFT хь, as in химия. It must sound clearly different from hard х." }
         ],
         [
-          { "ipa": "v", "example": "вода voda", "highlighted": "[v]oda", "description": "voiced labiodental fricative (hard)" },
-          { "ipa": "vʲ", "example": "вить vit'", "highlighted": "[v]it'", "description": "voiced labiodental fricative (soft)" },
-          { "ipa": "z", "example": "зона zona", "highlighted": "[z]ona", "description": "voiced alveolar fricative (hard)" },
-          { "ipa": "zʲ", "example": "зима zima", "highlighted": "[z]ima", "description": "voiced alveolar fricative (soft)" },
+          { "ipa": "v", "example": "вода voda", "highlighted": "[v]oda", "description": "voiced labiodental fricative (hard)", "say": "в", "actorNote": "HARD в, as in вода." },
+          { "ipa": "vʲ", "example": "вить vit'", "highlighted": "[v]it'", "description": "voiced labiodental fricative (soft)", "say": "вь", "actorNote": "SOFT вь, as in вить. It must sound clearly different from hard в." },
+          { "ipa": "z", "example": "зона zona", "highlighted": "[z]ona", "description": "voiced alveolar fricative (hard)", "say": "з", "actorNote": "HARD з, as in зона." },
+          { "ipa": "zʲ", "example": "зима zima", "highlighted": "[z]ima", "description": "voiced alveolar fricative (soft)", "say": "зь", "actorNote": "SOFT зь, as in зима. It must sound clearly different from hard з." },
           null,
           null
         ]
@@ -834,14 +834,14 @@ export const LANGUAGE_DATA = {
       "rowSubtypes": ["unvoiced", "voiced"],
       "rows": [
         [
-          { "ipa": "ts", "example": "цепь tsep'", "highlighted": "[ts]ep'", "description": "voiceless alveolar affricate (always hard)" },
-          { "ipa": "ʂ", "example": "шум shum", "highlighted": "[sh]um", "description": "voiceless retroflex fricative (always hard)" },
-          { "ipa": "ɕː", "example": "щи shchi", "highlighted": "[shch]i", "description": "long voiceless alveolopalatal fricative (always soft)" },
-          { "ipa": "tɕ", "example": "час chas", "highlighted": "[ch]as", "description": "voiceless alveolopalatal affricate (always soft)" }
+          { "ipa": "ts", "example": "цепь tsep'", "highlighted": "[ts]ep'", "description": "voiceless alveolar affricate (always hard)", "say": "ц" },
+          { "ipa": "ʂ", "example": "шум shum", "highlighted": "[sh]um", "description": "voiceless retroflex fricative (always hard)", "say": "ш" },
+          { "ipa": "ɕː", "example": "щи shchi", "highlighted": "[shch]i", "description": "long voiceless alveolopalatal fricative (always soft)", "say": "щ" },
+          { "ipa": "tɕ", "example": "час chas", "highlighted": "[ch]as", "description": "voiceless alveolopalatal affricate (always soft)", "say": "ч" }
         ],
         [
           null,
-          { "ipa": "ʐ", "example": "жар zhar", "highlighted": "[zh]ar", "description": "voiced retroflex fricative (always hard)" },
+          { "ipa": "ʐ", "example": "жар zhar", "highlighted": "[zh]ar", "description": "voiced retroflex fricative (always hard)", "say": "ж" },
           null,
           null
         ]
@@ -855,15 +855,15 @@ export const LANGUAGE_DATA = {
       "subtype": "sonorant",
       "rows": [
         [
-          { "ipa": "m", "example": "мама mama", "highlighted": "[m]ama", "description": "bilabial nasal (hard)" },
-          { "ipa": "mʲ", "example": "мясо myaso", "highlighted": "[m]yaso", "description": "bilabial nasal (soft)" },
-          { "ipa": "n", "example": "нос nos", "highlighted": "[n]os", "description": "alveolar nasal (hard)" },
-          { "ipa": "nʲ", "example": "няня nyanya", "highlighted": "[n]yanya", "description": "alveolar nasal (soft)" },
-          { "ipa": "ɫ", "example": "лук luk", "highlighted": "[l]uk", "description": "velarized lateral (hard)" },
-          { "ipa": "lʲ", "example": "лить lit'", "highlighted": "[l]it'", "description": "alveolar lateral (soft)" },
-          { "ipa": "r", "example": "рот rot", "highlighted": "[r]ot", "description": "alveolar trill (hard)" },
-          { "ipa": "rʲ", "example": "ряд ryad", "highlighted": "[r]yad", "description": "alveolar trill (soft)" },
-          { "ipa": "j", "example": "май may", "highlighted": "ma[y]", "description": "palatal approximant (always soft)" }
+          { "ipa": "m", "example": "мама mama", "highlighted": "[m]ama", "description": "bilabial nasal (hard)", "say": "м", "actorNote": "HARD м, as in мама." },
+          { "ipa": "mʲ", "example": "мясо myaso", "highlighted": "[m]yaso", "description": "bilabial nasal (soft)", "say": "мь", "actorNote": "SOFT мь, as in мясо. It must sound clearly different from hard м." },
+          { "ipa": "n", "example": "нос nos", "highlighted": "[n]os", "description": "alveolar nasal (hard)", "say": "н", "actorNote": "HARD н, as in нос." },
+          { "ipa": "nʲ", "example": "няня nyanya", "highlighted": "[n]yanya", "description": "alveolar nasal (soft)", "say": "нь", "actorNote": "SOFT нь, as in няня. It must sound clearly different from hard н." },
+          { "ipa": "ɫ", "example": "лук luk", "highlighted": "[l]uk", "description": "velarized lateral (hard)", "say": "л", "actorNote": "HARD л, as in лук." },
+          { "ipa": "lʲ", "example": "лить lit'", "highlighted": "[l]it'", "description": "alveolar lateral (soft)", "say": "ль", "actorNote": "SOFT ль, as in лить. It must sound clearly different from hard л." },
+          { "ipa": "r", "example": "рот rot", "highlighted": "[r]ot", "description": "alveolar trill (hard)", "say": "р", "actorNote": "HARD р, as in рот." },
+          { "ipa": "rʲ", "example": "ряд ryad", "highlighted": "[r]yad", "description": "alveolar trill (soft)", "say": "рь", "actorNote": "SOFT рь, as in ряд. It must sound clearly different from hard р." },
+          { "ipa": "j", "example": "йод yod", "highlighted": "[y]od", "description": "palatal approximant (always soft)", "say": "й" }
         ]
       ]
     }
@@ -877,7 +877,9 @@ export const LANGUAGE_DATA = {
   "notes": [
     { "topic": "Accent", "text": "Brazilian Portuguese (general standard)." },
     { "topic": "Symbols", "text": "tʃ and dʒ (tia, dia) are how t and d sound before i in most of Brazil; they are shown because learners need to produce them. ʁ (rato) varies a lot by region ([h], [x], [χ])." },
-    { "topic": "Diphthongs", "text": "Written with j and w for the glide (aj, aw), the same notation as for every non-English language here." }
+    { "topic": "Diphthongs", "text": "Written with j and w for the glide (aj, aw), the same notation as for every non-English language here." },
+    { "topic": "Final l and ou", "text": "At the end of a syllable, l is pronounced w in most of Brazil (sol, sul, mil), so it makes extra diphthongs that are not shown separately. The spelling ou (sou, ouro) is usually just o in everyday speech." },
+    { "topic": "Nasal vowels", "text": "An m or n after the vowel in the same syllable (fim, onda) mainly shows that the vowel is nasal, so it is highlighted with the vowel. At the end of a word, em is the diphthong ẽj̃ (bem, também)." }
   ],
   "sections": [
     {
@@ -888,7 +890,7 @@ export const LANGUAGE_DATA = {
       "subtype": "oral",
       "rows": [
         [
-          { "ipa": "i", "example": "mil", "highlighted": "m[i]l", "description": "close front unrounded vowel" },
+          { "ipa": "i", "example": "vi", "highlighted": "v[i]", "description": "close front unrounded vowel" },
           null,
           null,
           { "ipa": "u", "example": "luz", "highlighted": "l[u]z", "description": "close back rounded vowel" }
@@ -915,14 +917,14 @@ export const LANGUAGE_DATA = {
       "subtype": "nasal",
       "rows": [
         [
-          { "ipa": "ĩ", "example": "fim", "highlighted": "f[i]m", "description": "nasalized close front vowel" },
+          { "ipa": "ĩ", "example": "fim", "highlighted": "f[im]", "description": "nasalized close front vowel" },
           null,
-          { "ipa": "ũ", "example": "um", "highlighted": "[u]m", "description": "nasalized close back vowel" }
+          { "ipa": "ũ", "example": "um", "highlighted": "[um]", "description": "nasalized close back vowel" }
         ],
         [
-          { "ipa": "ẽ", "example": "tempo", "highlighted": "t[e]mpo", "description": "nasalized close-mid front vowel" },
+          { "ipa": "ẽ", "example": "tempo", "highlighted": "t[em]po", "description": "nasalized close-mid front vowel", "say": "ẽ", "actorNote": "One steady nasal vowel, as in tempo. No glide at the end (not the ending of bem)." },
           null,
-          { "ipa": "õ", "example": "onda", "highlighted": "[o]nda", "description": "nasalized close-mid back vowel" }
+          { "ipa": "õ", "example": "onda", "highlighted": "[on]da", "description": "nasalized close-mid back vowel" }
         ],
         [
           null,
@@ -941,7 +943,7 @@ export const LANGUAGE_DATA = {
         [
           { "ipa": "uj", "example": "fui", "highlighted": "f[ui]", "description": "falling diphthong to [j]" },
           { "ipa": "ej", "example": "lei", "highlighted": "l[ei]", "description": "falling diphthong to [j]" },
-          { "ipa": "ɛj", "example": "papéis", "highlighted": "pap[éis]", "description": "falling diphthong to [j]" },
+          { "ipa": "ɛj", "example": "papéis", "highlighted": "pap[éi]s", "description": "falling diphthong to [j]" },
           { "ipa": "ɔj", "example": "herói", "highlighted": "her[ói]", "description": "falling diphthong to [j]" },
           { "ipa": "oj", "example": "boi", "highlighted": "b[oi]", "description": "falling diphthong to [j]" },
           { "ipa": "aj", "example": "pai", "highlighted": "p[ai]", "description": "falling diphthong to [j]" }
@@ -963,10 +965,12 @@ export const LANGUAGE_DATA = {
       "rows": [
         [
           { "ipa": "ũj̃", "example": "muito", "highlighted": "m[ui]to", "description": "nasalized diphthong" },
+          { "ipa": "ẽj̃", "example": "bem", "highlighted": "b[em]", "description": "nasalized diphthong", "actorNote": "As in bem: the vowel glides towards a nasal i at the end." },
           { "ipa": "õj̃", "example": "põe", "highlighted": "p[õe]", "description": "nasalized diphthong" },
           { "ipa": "ãj̃", "example": "mãe", "highlighted": "m[ãe]", "description": "nasalized diphthong" }
         ],
         [
+          null,
           null,
           null,
           { "ipa": "ãw̃", "example": "mão", "highlighted": "m[ão]", "description": "nasalized diphthong" }
@@ -981,21 +985,21 @@ export const LANGUAGE_DATA = {
       "rows": [
         [
           { "ipa": "p", "example": "pão", "highlighted": "[p]ão", "description": "voiceless bilabial stop" },
-          { "ipa": "t", "example": "tudo", "highlighted": "[t]udo", "description": "voiceless alveolar stop" },
-          { "ipa": "k", "example": "casa", "highlighted": "[c]asa", "description": "voiceless velar stop" },
-          { "ipa": "tʃ", "example": "tia", "highlighted": "[t]ia", "description": "voiceless postalveolar affricate (before i)" },
           { "ipa": "f", "example": "fazer", "highlighted": "[f]azer", "description": "voiceless labiodental fricative" },
+          { "ipa": "t", "example": "tudo", "highlighted": "[t]udo", "description": "voiceless alveolar stop" },
           { "ipa": "s", "example": "sol", "highlighted": "[s]ol", "description": "voiceless alveolar fricative" },
-          { "ipa": "ʃ", "example": "chá", "highlighted": "[ch]á", "description": "voiceless postalveolar fricative" }
+          { "ipa": "ʃ", "example": "chá", "highlighted": "[ch]á", "description": "voiceless postalveolar fricative" },
+          { "ipa": "tʃ", "example": "tia", "highlighted": "[t]ia", "description": "voiceless postalveolar affricate (before i)" },
+          { "ipa": "k", "example": "casa", "highlighted": "[c]asa", "description": "voiceless velar stop" }
         ],
         [
           { "ipa": "b", "example": "bom", "highlighted": "[b]om", "description": "voiced bilabial stop" },
-          { "ipa": "d", "example": "dado", "highlighted": "[d]ado", "description": "voiced alveolar stop" },
-          { "ipa": "g", "example": "gato", "highlighted": "[g]ato", "description": "voiced velar stop" },
-          { "ipa": "dʒ", "example": "dia", "highlighted": "[d]ia", "description": "voiced postalveolar affricate (before i)" },
           { "ipa": "v", "example": "voz", "highlighted": "[v]oz", "description": "voiced labiodental fricative" },
+          { "ipa": "d", "example": "dado", "highlighted": "[d]ado", "description": "voiced alveolar stop" },
           { "ipa": "z", "example": "zero", "highlighted": "[z]ero", "description": "voiced alveolar fricative" },
-          { "ipa": "ʒ", "example": "já", "highlighted": "[j]á", "description": "voiced postalveolar fricative" }
+          { "ipa": "ʒ", "example": "já", "highlighted": "[j]á", "description": "voiced postalveolar fricative" },
+          { "ipa": "dʒ", "example": "dia", "highlighted": "[d]ia", "description": "voiced postalveolar affricate (before i)" },
+          { "ipa": "g", "example": "gato", "highlighted": "[g]ato", "description": "voiced velar stop" }
         ],
         [
           { "ipa": "m", "example": "mar", "highlighted": "[m]ar", "description": "bilabial nasal" },
@@ -1005,8 +1009,8 @@ export const LANGUAGE_DATA = {
           { "ipa": "ʎ", "example": "olho", "highlighted": "o[lh]o", "description": "palatal lateral approximant" },
           { "ipa": "ɾ", "example": "caro", "highlighted": "ca[r]o", "description": "alveolar tap" },
           { "ipa": "ʁ", "example": "rato", "highlighted": "[r]ato", "description": "uvular fricative (varies regionally)" },
-          { "ipa": "w", "example": "mau", "highlighted": "ma[u]", "description": "labial-velar approximant" },
-          { "ipa": "j", "example": "iate", "highlighted": "[i]ate", "description": "palatal approximant" }
+          { "ipa": "w", "example": "água", "highlighted": "ág[u]a", "description": "labial-velar approximant", "say": "w", "actorNote": "A quick glide, as in the last syllable of água, not a full u." },
+          { "ipa": "j", "example": "praia", "highlighted": "pra[i]a", "description": "palatal approximant", "say": "y", "actorNote": "A quick glide, as in the last syllable of praia, not a full i." }
         ]
       ]
     }
@@ -1377,9 +1381,11 @@ export const LANGUAGE_DATA = {
   "defaultVoice": "male",
   "notes": [
     { "topic": "Romanisation", "text": "ISO 15919, the standard scholarly romanisation of Devanagari." },
-    { "topic": "Layout", "text": "The stops follow the Devanagari varga grid that Hindi speakers learn at school: columns by place, rows voiceless / aspirated / voiced / breathy voiced / nasal." },
+    { "topic": "Layout", "text": "The stops use the same groups as the Devanagari varga grid that Hindi speakers learn at school, turned on its side: each varga is a column, and the rows are voiceless / aspirated / voiced / breathy voiced / nasal. School order starts at the throat (क ka first); here the columns run from the lips to the throat, like every other chart." },
     { "topic": "Symbols", "text": "च छ ज झ are written tʃ tʃʰ dʒ dʒʱ (affricates, as most learners hear them) rather than the older palatal-stop symbols c cʰ ɟ ɟʱ. Short i and u are ɪ and ʊ." },
-    { "topic": "Not shown", "text": "ɲ (ञ) is left empty: it barely occurs in Hindi as a separate sound (ज्ञान is pronounced gyān). Nasal vowels (हाँ) and the Perso-Arabic loan sounds (f, z, x, ɣ, q) are not shown." }
+    { "topic": "Not shown", "text": "ɲ (ञ) is left empty: it barely occurs in Hindi as a separate sound (ज्ञान is pronounced gyān). The Perso-Arabic loan sounds x, ɣ and q are not shown because most speakers replace them with kʰ, g and k." },
+    { "topic": "f and z", "text": "फ़ and ज़ came in with Persian, Arabic and English words. They are shown because they are standard in educated speech, although some speakers use pʰ and dʒ instead." },
+    { "topic": "Nasal vowels", "text": "Nasalisation changes meaning in Hindi (है hai 'is', हैं 'are') and can apply to nearly every vowel. One example, ãː (हाँ), is shown rather than a second full set. The tilde in hā̃ marks the nasal vowel." }
   ],
   "sections": [
     {
@@ -1390,23 +1396,23 @@ export const LANGUAGE_DATA = {
       "subtype": "oral",
       "rows": [
         [
-          { "ipa": "iː", "example": "ईश्वर īśvar", "highlighted": "[ī]śvar", "description": "close front unrounded vowel (long)" },
-          { "ipa": "ɪ", "example": "इति iti", "highlighted": "[i]ti", "description": "near-close front unrounded vowel (short i)" },
+          { "ipa": "iː", "example": "ईश्वर īśvar", "highlighted": "[ī]śvar", "description": "close front unrounded vowel (long)", "say": "ई" },
+          { "ipa": "ɪ", "example": "इमली imlī", "highlighted": "[i]mlī", "description": "near-close front unrounded vowel (short i)", "say": "इ" },
           null,
-          { "ipa": "ʊ", "example": "उठा uṭhā", "highlighted": "[u]ṭhā", "description": "near-close back rounded vowel (short u)" },
-          { "ipa": "uː", "example": "ऊपर ūpar", "highlighted": "[ū]par", "description": "close back rounded vowel (long)" }
+          { "ipa": "ʊ", "example": "उठा uṭhā", "highlighted": "[u]ṭhā", "description": "near-close back rounded vowel (short u)", "say": "उ" },
+          { "ipa": "uː", "example": "ऊपर ūpar", "highlighted": "[ū]par", "description": "close back rounded vowel (long)", "say": "ऊ" }
         ],
         [
-          { "ipa": "eː", "example": "एक ek", "highlighted": "[e]k", "description": "close-mid front unrounded vowel" },
-          { "ipa": "ɛː", "example": "ऐनक ainak", "highlighted": "[ai]nak", "description": "open-mid front unrounded vowel" },
-          { "ipa": "ə", "example": "अगर agar", "highlighted": "[a]gar", "description": "mid central vowel (schwa)" },
-          { "ipa": "ɔː", "example": "औरत aurat", "highlighted": "[au]rat", "description": "open-mid back rounded vowel" },
-          { "ipa": "oː", "example": "ओखली okhlī", "highlighted": "[o]khlī", "description": "close-mid back rounded vowel" }
+          { "ipa": "eː", "example": "एक ek", "highlighted": "[e]k", "description": "close-mid front unrounded vowel", "say": "ए" },
+          { "ipa": "ɛː", "example": "ऐनक ainak", "highlighted": "[ai]nak", "description": "open-mid front unrounded vowel", "say": "ऐ" },
+          { "ipa": "ə", "example": "अगर agar", "highlighted": "[a]gar", "description": "mid central vowel (schwa)", "say": "अ" },
+          { "ipa": "ɔː", "example": "औरत aurat", "highlighted": "[au]rat", "description": "open-mid back rounded vowel", "say": "औ" },
+          { "ipa": "oː", "example": "ओखली okhlī", "highlighted": "[o]khlī", "description": "close-mid back rounded vowel", "say": "ओ" }
         ],
         [
           null,
           null,
-          { "ipa": "aː", "example": "आम ām", "highlighted": "[ā]m", "description": "open central unrounded vowel (long)" },
+          { "ipa": "aː", "example": "आम ām", "highlighted": "[ā]m", "description": "open central unrounded vowel (long)", "say": "आ" },
           null,
           null
         ]
@@ -1414,66 +1420,83 @@ export const LANGUAGE_DATA = {
     },
     {
       "title": "Stops & Nasals (वर्ग)",
-      "subtitle": "Rows: voiceless / aspirated / voiced / breathy voiced / nasal. Columns: lips → back of mouth (the Devanagari varga order)",
+      "subtitle": "Rows: voiceless / aspirated / voiced / breathy voiced / nasal. Columns: lips → back of mouth",
       "category": "consonant",
       "at": [4, 1],
       "rowSubtypes": ["unvoiced", "aspirated", "voiced", "voiced", "sonorant"],
       "rows": [
         [
-          { "ipa": "p", "example": "पानी pānī", "highlighted": "[p]ānī", "description": "voiceless bilabial stop (unaspirated)" },
-          { "ipa": "t̪", "example": "ताज tāj", "highlighted": "[t]āj", "description": "voiceless dental stop (unaspirated)" },
-          { "ipa": "ʈ", "example": "टोपी ṭopī", "highlighted": "[ṭ]opī", "description": "voiceless retroflex stop (unaspirated)" },
-          { "ipa": "tʃ", "example": "चाय cāy", "highlighted": "[c]āy", "description": "voiceless postalveolar affricate" },
-          { "ipa": "k", "example": "काम kām", "highlighted": "[k]ām", "description": "voiceless velar stop (unaspirated)" }
+          { "ipa": "p", "example": "पानी pānī", "highlighted": "[p]ānī", "description": "voiceless bilabial stop (unaspirated)", "say": "प्" },
+          { "ipa": "t̪", "example": "ताज tāj", "highlighted": "[t]āj", "description": "voiceless dental stop (unaspirated)", "say": "त्" },
+          { "ipa": "ʈ", "example": "टोपी ṭopī", "highlighted": "[ṭ]opī", "description": "voiceless retroflex stop (unaspirated)", "say": "ट्" },
+          { "ipa": "tʃ", "example": "चाय cāy", "highlighted": "[c]āy", "description": "voiceless postalveolar affricate", "say": "च्" },
+          { "ipa": "k", "example": "काम kām", "highlighted": "[k]ām", "description": "voiceless velar stop (unaspirated)", "say": "क्" }
         ],
         [
-          { "ipa": "pʰ", "example": "फल phal", "highlighted": "[ph]al", "description": "voiceless bilabial stop (aspirated)" },
-          { "ipa": "t̪ʰ", "example": "थाली thālī", "highlighted": "[th]ālī", "description": "voiceless dental stop (aspirated)" },
-          { "ipa": "ʈʰ", "example": "ठंडा ṭhaṇḍā", "highlighted": "[ṭh]aṇḍā", "description": "voiceless retroflex stop (aspirated)" },
-          { "ipa": "tʃʰ", "example": "छत chat", "highlighted": "[ch]at", "description": "aspirated postalveolar affricate" },
-          { "ipa": "kʰ", "example": "खाना khānā", "highlighted": "[kh]ānā", "description": "voiceless velar stop (aspirated)" }
+          { "ipa": "pʰ", "example": "फल phal", "highlighted": "[ph]al", "description": "voiceless bilabial stop (aspirated)", "say": "फ्", "actorNote": "फ is p with a puff of air, NOT f. Say फल with p-h, not \"fal\"." },
+          { "ipa": "t̪ʰ", "example": "थाली thālī", "highlighted": "[th]ālī", "description": "voiceless dental stop (aspirated)", "say": "थ्" },
+          { "ipa": "ʈʰ", "example": "ठंडा ṭhaṇḍā", "highlighted": "[ṭh]aṇḍā", "description": "voiceless retroflex stop (aspirated)", "say": "ठ्" },
+          { "ipa": "tʃʰ", "example": "छत chat", "highlighted": "[ch]at", "description": "aspirated postalveolar affricate", "say": "छ्" },
+          { "ipa": "kʰ", "example": "खाना khānā", "highlighted": "[kh]ānā", "description": "voiceless velar stop (aspirated)", "say": "ख्" }
         ],
         [
-          { "ipa": "b", "example": "बस bas", "highlighted": "[b]as", "description": "voiced bilabial stop (unaspirated)" },
-          { "ipa": "d̪", "example": "दाल dāl", "highlighted": "[d]āl", "description": "voiced dental stop (unaspirated)" },
-          { "ipa": "ɖ", "example": "डाल ḍāl", "highlighted": "[ḍ]āl", "description": "voiced retroflex stop (unaspirated)" },
-          { "ipa": "dʒ", "example": "जल jal", "highlighted": "[j]al", "description": "voiced postalveolar affricate" },
-          { "ipa": "g", "example": "गाना gānā", "highlighted": "[g]ānā", "description": "voiced velar stop (unaspirated)" }
+          { "ipa": "b", "example": "बस bas", "highlighted": "[b]as", "description": "voiced bilabial stop (unaspirated)", "say": "ब्" },
+          { "ipa": "d̪", "example": "दाल dāl", "highlighted": "[d]āl", "description": "voiced dental stop (unaspirated)", "say": "द्" },
+          { "ipa": "ɖ", "example": "डाल ḍāl", "highlighted": "[ḍ]āl", "description": "voiced retroflex stop (unaspirated)", "say": "ड्" },
+          { "ipa": "dʒ", "example": "जल jal", "highlighted": "[j]al", "description": "voiced postalveolar affricate", "say": "ज्" },
+          { "ipa": "g", "example": "गाना gānā", "highlighted": "[g]ānā", "description": "voiced velar stop (unaspirated)", "say": "ग्" }
         ],
         [
-          { "ipa": "bʱ", "example": "भाई bhāī", "highlighted": "[bh]āī", "description": "voiced bilabial stop (aspirated)" },
-          { "ipa": "d̪ʱ", "example": "धन dhan", "highlighted": "[dh]an", "description": "voiced dental stop (aspirated)" },
-          { "ipa": "ɖʱ", "example": "ढोल ḍhol", "highlighted": "[ḍh]ol", "description": "voiced retroflex stop (aspirated)" },
-          { "ipa": "dʒʱ", "example": "झील jhīl", "highlighted": "[jh]īl", "description": "breathy voiced postalveolar affricate" },
-          { "ipa": "gʱ", "example": "घर ghar", "highlighted": "[gh]ar", "description": "voiced velar stop (aspirated)" }
+          { "ipa": "bʱ", "example": "भाई bhāī", "highlighted": "[bh]āī", "description": "voiced bilabial stop (aspirated)", "say": "भ्" },
+          { "ipa": "d̪ʱ", "example": "धन dhan", "highlighted": "[dh]an", "description": "voiced dental stop (aspirated)", "say": "ध्" },
+          { "ipa": "ɖʱ", "example": "ढोल ḍhol", "highlighted": "[ḍh]ol", "description": "voiced retroflex stop (aspirated)", "say": "ढ्" },
+          { "ipa": "dʒʱ", "example": "झील jhīl", "highlighted": "[jh]īl", "description": "breathy voiced postalveolar affricate", "say": "झ्" },
+          { "ipa": "gʱ", "example": "घर ghar", "highlighted": "[gh]ar", "description": "voiced velar stop (aspirated)", "say": "घ्" }
         ],
         [
-          { "ipa": "m", "example": "माता mātā", "highlighted": "[m]ātā", "description": "bilabial nasal" },
-          { "ipa": "n", "example": "नाक nāk", "highlighted": "[n]āk", "description": "dental nasal" },
-          { "ipa": "ɳ", "example": "कारण kāraṇ", "highlighted": "kāra[ṇ]", "description": "retroflex nasal" },
+          { "ipa": "m", "example": "माता mātā", "highlighted": "[m]ātā", "description": "bilabial nasal", "say": "म्" },
+          { "ipa": "n", "example": "नाक nāk", "highlighted": "[n]āk", "description": "dental nasal", "say": "न्" },
+          { "ipa": "ɳ", "example": "कारण kāraṇ", "highlighted": "kāra[ṇ]", "description": "retroflex nasal", "say": "ण्" },
           null,
-          { "ipa": "ŋ", "example": "रंग raṅg", "highlighted": "ra[ṅ]g", "description": "velar nasal (only before k, g)" }
+          { "ipa": "ŋ", "example": "रंग raṅg", "highlighted": "ra[ṅ]g", "description": "velar nasal (only before k, g)", "say": "ङ्" }
         ]
+      ]
+    },
+    {
+      "title": "Nasal",
+      "subtitle": "One example: nearly every Hindi vowel can be nasalised",
+      "category": "vowel",
+      "at": [3, 7],
+      "subtype": "nasal",
+      "list": [
+        { "ipa": "ãː", "example": "हाँ hā̃", "highlighted": "h[ā̃]", "description": "nasalized open vowel (long)", "say": "आँ" }
       ]
     },
     {
       "title": "Fricatives & Approximants",
       "category": "consonant",
       "at": [4, 7],
-      "rowSubtypes": ["unvoiced", "voiced"],
+      "rowSubtypes": ["unvoiced", "voiced", "sonorant"],
       "rows": [
         [
-          { "ipa": "s", "example": "साथ sāth", "highlighted": "[s]āth", "description": "voiceless alveolar fricative" },
-          { "ipa": "ʃ", "example": "शहर śahar", "highlighted": "[ś]ahar", "description": "voiceless postalveolar fricative" }
+          { "ipa": "f", "example": "फ़ोन fon", "highlighted": "[f]on", "description": "voiceless labiodental fricative", "say": "फ़्", "actorNote": "फ़ is a true f, as in फ़ोन; it must sound different from फ." },
+          { "ipa": "s", "example": "साथ sāth", "highlighted": "[s]āth", "description": "voiceless alveolar fricative", "say": "स्" },
+          { "ipa": "ʃ", "example": "शहर śahar", "highlighted": "[ś]ahar", "description": "voiceless postalveolar fricative", "say": "श्" },
+          null
         ],
         [
-          { "ipa": "ʋ", "example": "वह vah", "highlighted": "[v]ah", "description": "labiodental approximant" },
-          { "ipa": "l", "example": "लाल lāl", "highlighted": "[l]āl", "description": "alveolar lateral approximant" },
-          { "ipa": "r", "example": "राम rām", "highlighted": "[r]ām", "description": "alveolar trill" },
-          { "ipa": "ɽ", "example": "बड़ा baṛā", "highlighted": "ba[ṛ]ā", "description": "retroflex flap" },
-          { "ipa": "ɽʱ", "example": "पढ़ना paṛhnā", "highlighted": "pa[ṛh]nā", "description": "breathy voiced retroflex flap" },
-          { "ipa": "j", "example": "यह yah", "highlighted": "[y]ah", "description": "palatal approximant" },
-          { "ipa": "ɦ", "example": "हाथ hāth", "highlighted": "[h]āth", "description": "voiced glottal fricative" }
+          null,
+          { "ipa": "z", "example": "ज़मीन zamīn", "highlighted": "[z]amīn", "description": "voiced alveolar fricative", "say": "ज़्" },
+          null,
+          { "ipa": "ɦ", "example": "हाथ hāth", "highlighted": "[h]āth", "description": "voiced glottal fricative", "say": "ह्" }
+        ],
+        [
+          { "ipa": "ʋ", "example": "वापस vāpas", "highlighted": "[v]āpas", "description": "labiodental approximant", "say": "व्" },
+          { "ipa": "l", "example": "लाल lāl", "highlighted": "[l]āl", "description": "alveolar lateral approximant", "say": "ल्" },
+          { "ipa": "r", "example": "राम rām", "highlighted": "[r]ām", "description": "alveolar trill", "say": "र्" },
+          { "ipa": "ɽ", "example": "बड़ा baṛā", "highlighted": "ba[ṛ]ā", "description": "retroflex flap", "say": "ड़्" },
+          { "ipa": "ɽʱ", "example": "सीढ़ी sīṛhī", "highlighted": "sī[ṛh]ī", "description": "breathy voiced retroflex flap", "say": "ढ़्" },
+          { "ipa": "j", "example": "याद yād", "highlighted": "[y]ād", "description": "palatal approximant", "say": "य्" }
         ]
       ]
     }

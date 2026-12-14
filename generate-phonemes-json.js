@@ -59,6 +59,10 @@ for (const [langCode, lang] of Object.entries(LANGUAGE_DATA)) {
           highlighted: c.highlighted ?? '',
           // sounds said around this one when recording, e.g. { before: '', after: 'ə' }
           frame,
+          // optional: what the actor script prints as the sound (instead of the
+          // highlighted letters), and a note to the actor
+          ...(c.say && { say: c.say }),
+          ...(c.actorNote && { actorNote: c.actorNote }),
           needsSchwa:  frame.after === SCHWA && !frame.before,
           // filenames without the "-{voice}.mp3" suffix
           phonemeFile: `${langCode}-phoneme-${pid}`,
