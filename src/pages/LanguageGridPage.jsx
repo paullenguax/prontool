@@ -1,6 +1,7 @@
 import { useNavigate } from 'react-router-dom'
 import { useLanguageStatus } from '../hooks/useLanguageStatus.js'
 import LanguageBadge from '../components/LanguageBadge.jsx'
+import { LANGUAGE_BADGES, FAMILY_COLOURS } from '../languageBadges.js'
 import lenguaxLogo from '../assets/Lenguax-Logo-Abbreviated-Square.png'
 
 export default function LanguageGridPage() {
@@ -26,10 +27,12 @@ export default function LanguageGridPage() {
             <button
               key={code}
               onClick={() => navigate(`/${code}`)}
+              style={familyEdge(code, 5)}
               className="flex flex-col items-center gap-2 p-5 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md hover:border-sky-300 transition-all group"
             >
               <LanguageBadge code={code} size="md" className="group-hover:scale-110 transition-transform" />
               <span className="text-sm font-semibold text-gray-700 text-center leading-tight">{name}</span>
+              <FamilyName code={code} className="text-[11px]" />
             </button>
           ))}
         </div>
@@ -41,10 +44,12 @@ export default function LanguageGridPage() {
               {comingSoon.map(({ code, name }) => (
                 <div
                   key={code}
+                  style={familyEdge(code, 4)}
                   className="flex flex-col items-center gap-1.5 p-4 bg-white rounded-xl border border-gray-100 opacity-50 select-none"
                 >
                   <LanguageBadge code={code} size="sm" className="grayscale" />
                   <span className="text-xs text-gray-500 text-center leading-tight">{name}</span>
+                  <FamilyName code={code} className="text-[10px]" />
                 </div>
               ))}
             </div>
@@ -59,3 +64,23 @@ export default function LanguageGridPage() {
   )
 }
 
+// Language family shown as a coloured top edge on the card, named underneath,
+// so the colour never carries the meaning alone
+function familyColour(code) {
+  return FAMILY_COLOURS[LANGUAGE_BADGES[code]?.family]
+}
+
+function familyEdge(code, px) {
+  const colour = familyColour(code)
+  return colour ? { borderTop: `${px}px solid ${colour}` } : undefined
+}
+
+function FamilyName({ code, className }) {
+  const family = LANGUAGE_BADGES[code]?.family
+  if (!family) return null
+  return (
+    <span className={`font-semibold uppercase tracking-wider ${className}`} style={{ color: familyColour(code) }}>
+      {family}
+    </span>
+  )
+}

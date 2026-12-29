@@ -107,7 +107,7 @@ The legend only shows a contrast (nasal/oral, voiced/unvoiced, aspirated/unaspir
 
 **Keywords.** A trailing gloss in `example` (e.g. `"八 bā (eight)"`) is moved into the hover tooltip; when `highlighted` covers only the romanisation, the character is shown in front (`八 - bā`). Highlighted letters turn red while the word plays.
 
-**Language badges** replace flags (2026-12-29): a brand-blue tile with the BCP 47 tag (EN-GB, ZH, AR…) over the language's own name (中文, العربية…), from `src/languageBadges.js` via `LanguageBadge.jsx`. Flags were dropped because one country's flag can't stand for Mandarin or Arabic, and the same system is used for every language. The region is added only where learners choose between national varieties (English, Spanish, French, Portuguese). A new language needs an entry in `languageBadges.js`. The `flag` emoji in `languages.js` is no longer shown on the public site.
+**Language badges** replace flags (2026-12-29): a brand-blue tile with the BCP 47 tag (EN-GB, ZH, AR…) over the language's own name (中文, العربية…), from `src/languageBadges.js` via `LanguageBadge.jsx`. Flags were dropped because one country's flag can't stand for Mandarin or Arabic, and the same system is used for every language. The region is added only where learners choose between national varieties (English, Spanish, French, Portuguese). On the home page each card also has a top edge in its **language family** colour, with the family named underneath (`family` + `FAMILY_COLOURS` in the same file; Germanic uses the brand blue). Badges themselves stay brand blue everywhere. A new language needs an entry in `languageBadges.js`, with its family. The `flag` emoji in `languages.js` is no longer shown on the public site.
 
 **Fonts:** Noto Sans (cells; chosen because the Open Sans web subsets lack most IPA glyphs) and Oswald (titles), self-hosted via `@fontsource`.
 
@@ -166,4 +166,4 @@ Managed from RaterSystemNew at `/admin/pronunciation`:
 
 ## Last updated
 
-2026-12-29 (language badges replace flags)
+2026-12-29 (language badges replace flags; family colours on home page cards)
