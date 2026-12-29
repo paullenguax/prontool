@@ -2,7 +2,7 @@ import React, { useMemo, useState, useRef, useCallback } from 'react'
 import PhonemeCell from './PhonemeCell.jsx'
 import ChartInfo from './ChartInfo.jsx'
 import { soundFrame, frameVariant } from '../schwa.js'
-import { flagUrl } from '../flags.js'
+import LanguageBadge from './LanguageBadge.jsx'
 import '@fontsource/noto-sans/400.css'
 import '@fontsource/noto-sans/600.css'
 import '@fontsource/oswald/500.css'
@@ -168,8 +168,6 @@ export default function PhonemicChart({ language, langData, voice, play, playing
     focusEntry(best)
   }, [entries, focusedKey, focusEntry, play, language, voice])
 
-  const flag = flagUrl(langData.flag)
-
   return (
     <div
       className={`pc-chart${compact ? ' pc-chart--compact' : ''}`}
@@ -226,9 +224,7 @@ export default function PhonemicChart({ language, langData, voice, play, playing
         </div>
 
         <aside className="pc-side">
-          {flag
-            ? <img className="pc-flag" src={flag} alt="" />
-            : <span className="pc-flag-emoji">{langData.flag}</span>}
+          <LanguageBadge code={language} size="lg" />
           <div className="pc-title">
             <div>Interactive</div>
             <div>Phonemic Chart</div>

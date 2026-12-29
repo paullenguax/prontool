@@ -192,7 +192,7 @@
 
 .pc-tooltip-ipa { margin-right: 6px; font-weight: 600; }
 
-/* ── Side panel: flag, title, legend ───────────────────────────────────── */
+/* ── Side panel: language badge, title, legend ───────────────────────────────────── */
 .pc-side {
   display: flex;
   flex-direction: column;
@@ -200,14 +200,6 @@
   text-align: right;
   min-width: 170px;
 }
-
-.pc-flag {
-  width: 116px;
-  height: auto;
-  display: block;
-}
-
-.pc-flag-emoji { font-size: 64px; line-height: 1; }
 
 .pc-title,
 .pc-name {

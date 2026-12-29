@@ -1,0 +1,36 @@
+.lang-badge {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #00528C;
+  color: #fff;
+  border-radius: 10px;
+  text-align: center;
+  line-height: 1.1;
+  box-sizing: border-box;
+}
+
+.lang-badge-tag {
+  font-family: 'Oswald', 'Arial Narrow', sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.lang-badge-name {
+  color: #B3C8D9;
+  font-family: 'Open Sans', system-ui, sans-serif;
+  white-space: nowrap;
+}
+
+.lang-badge--lg { width: 116px; height: 96px; gap: 6px; }
+.lang-badge--lg .lang-badge-tag  { font-size: 30px; }
+.lang-badge--lg .lang-badge-name { font-size: 16px; }
+
+.lang-badge--md { width: 84px; height: 68px; gap: 3px; border-radius: 8px; }
+.lang-badge--md .lang-badge-tag  { font-size: 22px; }
+.lang-badge--md .lang-badge-name { font-size: 12px; }
+
+.lang-badge--sm { width: 64px; height: 50px; gap: 2px; border-radius: 6px; }
+.lang-badge--sm .lang-badge-tag  { font-size: 16px; }
+.lang-badge--sm .lang-badge-name { font-size: 10px; }
