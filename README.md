@@ -166,6 +166,8 @@ Managed from RaterSystemNew at `/admin/pronunciation`:
 
 ## Last updated
 
+2026-12-30 (horizontal Lenguax wordmark, `src/assets/lenguax-wordmark.png`, replaces the tall logo at 180 px)
+
 2026-12-30 (Lenguax brand guidelines: home page in Montserrat + Source Sans 3 (`.brand-page`), charts keep their Storyline fonts; logo at full strength and 100 px on the home page and below standalone charts, footer hidden when embedded in an iframe)
 
 2026-12-29 (language badges replace flags; family colours on home page cards)
