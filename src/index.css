@@ -100,3 +100,12 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 }
+
+/* Lenguax brand guidelines: Montserrat headings, Source Sans body. Applied to
+   the home page only; the charts keep their Storyline-matched fonts. Noto
+   stays as the fallback for non-Latin text. */
+.brand-page {
+  font-family: 'Source Sans 3 Variable', "Noto Sans", "Noto Sans JP", "Noto Sans Arabic",
+    "Noto Sans Devanagari", system-ui, sans-serif;
+}
+.brand-page h1 { font-family: 'Montserrat Variable', sans-serif; }

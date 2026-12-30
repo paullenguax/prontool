@@ -2,7 +2,7 @@ import { useNavigate } from 'react-router-dom'
 import { useLanguageStatus } from '../hooks/useLanguageStatus.js'
 import LanguageBadge from '../components/LanguageBadge.jsx'
 import { LANGUAGE_BADGES, FAMILY_COLOURS } from '../languageBadges.js'
-import lenguaxLogo from '../assets/Lenguax-Logo-Abbreviated-Square.png'
+import lenguaxLogo from '../assets/lenguax-logo-trimmed.png'
 
 export default function LanguageGridPage() {
   const navigate = useNavigate()
@@ -12,14 +12,14 @@ export default function LanguageGridPage() {
   const comingSoon = languages.filter(l => l.status === 'coming_soon')
 
   return (
-    <div className="min-h-screen bg-gray-50 flex flex-col items-center py-12 px-6">
+    <div className="brand-page min-h-screen bg-gray-50 flex flex-col items-center py-12 px-6">
       <div className="w-full max-w-3xl">
-        <div className="flex items-center justify-between mb-10">
+        <div className="flex items-start justify-between gap-6 mb-10">
           <div>
             <h1 className="text-3xl font-bold text-gray-900">Interactive Phonemic Charts</h1>
             <p className="text-gray-500 mt-1">Select a language to explore its sound system</p>
           </div>
-          <img src={lenguaxLogo} alt="Lenguax" className="h-12 w-auto" />
+          <img src={lenguaxLogo} alt="Lenguax" className="w-[100px] h-auto shrink-0" />
         </div>
 
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-10">

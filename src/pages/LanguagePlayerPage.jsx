@@ -8,7 +8,9 @@ import { useAudio } from '../hooks/useAudio.js'
 import { useAvailableVoices, pickVoice } from '../hooks/useAvailableVoices.js'
 import PhonemicChart from '../components/PhonemicChart.jsx'
 import FitToWidth from '../components/FitToWidth.jsx'
-import lenguaxLogo from '../assets/Lenguax-Logo-Abbreviated-Square.png'
+import lenguaxLogo from '../assets/lenguax-logo-trimmed.png'
+
+const embedded = typeof window !== 'undefined' && window.self !== window.top
 
 export default function LanguagePlayerPage() {
   const { lang } = useParams()
@@ -124,10 +126,14 @@ export default function LanguagePlayerPage() {
           />
         </div>
         </FitToWidth>
-        <div className="no-export mt-4 flex items-center justify-between text-xs text-gray-300 min-w-max">
-          <span>lenguax.com/pronunciation</span>
-          <img src={lenguaxLogo} alt="Lenguax" className="h-8 w-auto opacity-40" />
-        </div>
+        {/* Standalone only: in an iframe (Canvas, Accent Course) the host page
+            carries the branding, and a fixed-height frame could crop the logo. */}
+        {!embedded && (
+          <div className="no-export mt-4 flex items-end justify-between text-xs text-gray-300 min-w-max">
+            <span>lenguax.com/pronunciation</span>
+            <img src={lenguaxLogo} alt="Lenguax" className="w-[100px] h-auto" />
+          </div>
+        )}
       </div>
     </div>
   )

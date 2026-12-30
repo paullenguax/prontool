@@ -11,6 +11,8 @@
     "prebuild": "node generate-phonemes-json.js"
   },
   "dependencies": {
+    "@fontsource-variable/montserrat": "^6.0.1",
+    "@fontsource-variable/source-sans-3": "^6.0.1",
     "@fontsource/noto-sans": "^5.3.0",
     "@fontsource/oswald": "^5.3.0",
     "firebase": "^11.0.0",
